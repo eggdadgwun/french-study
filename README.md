@@ -1,0 +1,38 @@
+# OntaLab 프랑스어 스터디 / French Study
+
+온타리오 Core French 과정으로 공부하는 7~12학년용 웹 앱입니다. 화면은 한국어와 영어를 지원합니다.
+
+**열기: https://eggdadgwun.github.io/french-study/**
+
+## 과정
+
+| 학년 | 과목 | 문화 주제 |
+| --- | --- | --- |
+| 7 | Grade 7 Core French | 캐나다 밖 아메리카의 프랑스어권 |
+| 8 | Grade 8 Core French | 유럽의 프랑스어권 |
+| 9 | FSF1D | 아프리카와 아시아의 프랑스어권 |
+| 10 | FSF2D | 전 세계 프랑스어권 |
+| 11 | FSF3U | 전 세계 프랑스어권 |
+| 12 | FSF4U | 전 세계 프랑스어권 |
+
+OCDSB 학교는 온타리오주 교육과정을 따릅니다. 이 앱은 아래 문서의 듣기, 말하기, 읽기, 쓰기 영역과 문법 항목을 바탕으로 만들었습니다.
+
+- [French as a Second Language, Grades 4-8 (2013)](https://www.edu.gov.on.ca/eng/curriculum/elementary/fsl18-2013curr.pdf)
+- [French as a Second Language, Grades 9-12 (2014)](https://www.edu.gov.on.ca/eng/curriculum/secondary/fsl912curr2014.pdf)
+
+French Immersion(FIF), Extended French(FEF), Open 과목(FSF1O 등)은 들어 있지 않습니다.
+
+## 알아 둘 점
+
+- 지문, 문제, 모범 글은 모두 이 앱을 위해 새로 쓴 것입니다. 교육청이나 교육부의 공식 자료가 아닙니다.
+- 시험 형식은 이 앱이 정한 연습 형식입니다. 언어 문제는 회차마다 다르고, 듣기와 읽기 지문은 단원 지문을 돌아가며 씁니다.
+- 듣기는 브라우저의 프랑스어 음성을 씁니다. Microsoft Edge의 음성이 가장 자연스럽습니다.
+- 기록은 지금 쓰는 브라우저에만 저장됩니다.
+
+## 개발
+
+빌드 과정이 없는 정적 웹 앱입니다. 콘텐츠 형식은 `js/core.js` 맨 위에 적혀 있습니다.
+
+    node tests/test.mjs
+
+GitHub에 올릴 때마다 Actions가 같은 검사를 합니다. 새 버전을 낼 때는 `js/version.js`, `index.html`의 `?v=`, `CHANGELOG.md`를 함께 올리세요.

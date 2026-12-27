@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Baby raccoon wearing round lab glasses">
+  <rect width="128" height="128" rx="30" fill="#C9EBE6"/>
+  <!-- ears -->
+  <circle cx="33" cy="35" r="15" fill="#37424A"/>
+  <circle cx="95" cy="35" r="15" fill="#37424A"/>
+  <circle cx="34.500" cy="37" r="7.500" fill="#4DB6AC"/>
+  <circle cx="93.500" cy="37" r="7.500" fill="#4DB6AC"/>
+  <!-- head -->
+  <path d="M64 25C90 25 108 42 110 65C111 74 117 79 114 84C107 99 87 109 64 109C41 109 21 99 14 84C11 79 17 74 18 65C20 42 38 25 64 25Z" fill="#7C8B96"/>
+  <!-- white cheeks and brow -->
+  <path d="M14 84C11 79 17 74 18 65C34 56 52 60 64 74C76 60 94 56 110 65C111 74 117 79 114 84C107 99 87 109 64 109C41 109 21 99 14 84Z" fill="#FFFFFF"/>
+  <path d="M24 53C31 41 46 38 56 45L50 54H26Z" fill="#FFFFFF"/>
+  <path d="M104 53C97 41 82 38 72 45L78 54H102Z" fill="#FFFFFF"/>
+  <!-- forehead stripe -->
+  <path d="M64 25C68 25 71 26 71 29L67 62H61L57 29C57 26 60 25 64 25Z" fill="#37424A"/>
+  <!-- mask -->
+  <path d="M60 58C50 46 30 48 22 62C17 71 17 80 23 84C36 89 54 84 60 70Z" fill="#37424A"/>
+  <path d="M68 58C78 46 98 48 106 62C111 71 111 80 105 84C92 89 74 84 68 70Z" fill="#37424A"/>
+  <!-- lenses -->
+  <circle cx="42" cy="67" r="19" fill="#4DB6AC" fill-opacity="0.35"/>
+  <circle cx="86" cy="67" r="19" fill="#4DB6AC" fill-opacity="0.35"/>
+  <!-- eyes -->
+  <circle cx="44" cy="68" r="10" fill="#FFFFFF"/>
+  <circle cx="84" cy="68" r="10" fill="#FFFFFF"/>
+  <circle cx="45" cy="69" r="7" fill="#1B2329"/>
+  <circle cx="83" cy="69" r="7" fill="#1B2329"/>
+  <circle cx="47.500" cy="66" r="2.500" fill="#FFFFFF"/>
+  <circle cx="85.500" cy="66" r="2.500" fill="#FFFFFF"/>
+  <!-- lens highlights -->
+  <g stroke="#FFFFFF" stroke-linecap="round" stroke-opacity="0.85">
+    <path d="M29 65L39 53" stroke-width="3.500"/>
+    <path d="M31 72L34 68.500" stroke-width="2.500"/>
+    <path d="M73 65L83 53" stroke-width="3.500"/>
+    <path d="M75 72L78 68.500" stroke-width="2.500"/>
+  </g>
+  <!-- glasses frame -->
+  <g fill="none" stroke="#1E7F74" stroke-width="5" stroke-linecap="round">
+    <circle cx="42" cy="67" r="19"/>
+    <circle cx="86" cy="67" r="19"/>
+    <path d="M60 63Q64 59 68 63"/>
+    <path d="M23 64L17 61"/>
+    <path d="M105 64L111 61"/>
+  </g>
+  <!-- nose and mouth -->
+  <path d="M57 85C57 82 60 81 64 81C68 81 71 82 71 85C71 89 67 92 64 92C61 92 57 89 57 85Z" fill="#1B2329"/>
+  <path d="M55 96Q60 101 64 96Q68 101 73 96" fill="none" stroke="#1B2329" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
