@@ -36,3 +36,10 @@ French Immersion(FIF), Extended French(FEF), Open 과목(FSF1O 등)은 들어 �
     node tests/test.mjs
 
 GitHub에 올릴 때마다 Actions가 같은 검사를 합니다. 새 버전을 낼 때는 `js/version.js`, `index.html`의 `?v=`, `CHANGELOG.md`를 함께 올리세요.
+
+## 배우는 순서
+
+1. **왕초보 첫걸음** (18개): 프랑스어를 처음 만나는 아이용. 한글 발음 표기, 그림, 소리로 배웁니다.
+2. **학년별 단원**: ‘배우기’의 그림 레슨 3개와 단어 놀이 2개를 먼저 하고, 읽기·듣기·문제로 넘어갑니다.
+
+한글 발음은 비슷한 소리를 적은 힌트입니다. 꼭 소리를 함께 들으세요.

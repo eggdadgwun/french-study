@@ -10,6 +10,7 @@ vm.runInThisContext(read('tests/checks.js'), { filename: 'checks.js' });
 const { errs, info } = globalThis.runChecks(globalThis.MS);
 const v = globalThis.APP_VERSION, top = (read('CHANGELOG.md').match(/v(\d+\.\d+\.\d+)/) || [])[1]; if (v !== top) errs.push('버전 ' + v + ' ≠ ' + top);
 for (const [, f] of read('index.html').matchAll(/(?:src|href)="((?:js|css)\/[^"]+)"/g)) if (!f.endsWith('?v=' + v)) errs.push('버전 ' + f);
-console.log(info);
+const learn = globalThis.runLearnChecks(globalThis.MS); errs.push(...learn.errs);
+console.log(info + " · " + learn.info);
 if (errs.length) { console.error(errs.join('\n')); process.exit(1); }
 console.log('모두 통과');

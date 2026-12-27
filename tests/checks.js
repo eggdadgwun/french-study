@@ -31,3 +31,17 @@ globalThis.runChecks = MS => {
   }
   return { errs, info: '단원 ' + MS.units.length + ' · 지문 ' + Object.keys(MS.passages).length + ' · 직접 쓴 문제 ' + hand + ' · 문제은행 ' + made + ' · 단어 ' + MS.units.reduce((a, u) => a + u.words.length, 0) + ' · 정답이 가장 긴 문제 ' + Math.round(100 * longest / hand) + '%' };
 };
+/* 그림 레슨 검사 */
+globalThis.runLearnChecks = MS => {
+  const errs = [], KO = /[가-힣]/, bad = (w, m) => errs.push(w + ' :: ' + m), both = (o, w) => { if (!o || !KO.test(o.ko) || !o.en || KO.test(o.en)) bad(w, '두 말: ' + JSON.stringify(o)); };
+  const tile = (b, w) => { if (b.list.length < 2) bad(w, '조각 부족'); if (!b.list.some(x => x.cut >= 0)) bad(w, '강조 없음'); b.list.forEach(x => { if (KO.test(x.fr) || !x.fr || !x.ko || !x.en || KO.test(x.en)) bad(w, '조각 ' + JSON.stringify(x)); }); if (/undefined|'| {2}|\*/.test(MS.tilesText(b))) bad(w, MS.tilesText(b)); };
+  if (MS.starts.length !== 18) bad('첫걸음', '개수 ' + MS.starts.length);
+  MS.starts.forEach(s => { both(s.title, s.id); s.tips.forEach(t => both(t, s.id)); if (!s.tips.length) bad(s.id, '말 없음'); s.builds.forEach(b => { tile(b, s.id); if (!KO.test(b.say)) bad(s.id, '소리 없음'); }); if (s.letters.length) { if (s.letters.map(x => x[0]).join('') !== 'ABCDEFGHIJKLMNOPQRSTUVWXYZ' || s.letters.some(x => !KO.test(x[1]))) bad(s.id, '알파벳'); } else { if (s.words.length < 6) bad(s.id, '단어 ' + s.words.length); s.words.forEach(w => { if (!w.icon || KO.test(w.fr) || !KO.test(w.say)) bad(s.id, w.fr); both(w.t, s.id); }); ['icon', 'fr'].forEach(k => { if (new Set(s.words.map(w => w[k])).size !== s.words.length) bad(s.id, '겹침 ' + k); }); } });
+  MS.units.forEach(u => {
+    const e = MS.easy[u.id]; if (!e || e.topics.length !== 3) return bad(u.id, '레슨 수'); if (!e.titles || e.titles.length !== 3) bad(u.id, '쉬운 제목'); else e.titles.forEach(t => both(t, u.id)); e.topics.forEach((t, i) => { const w = u.id + '.' + i; both(t.tip, w); if (!t.icon) bad(w, '그림'); tile(t.tiles, w); const a = t.ask; if (!/___/.test(a.q) || KO.test(a.q) || a.good === a.bad) bad(w, '빈칸 ' + a.q); both(Object.assign({}, a.why, { ko: a.why.ko + '가' }), w); });
+    if (u.words.some(w => !w.icon || /[A-Za-z가-힣]/.test(w.icon))) bad(u.id, '단어 그림'); [0, 6].forEach(n => { if (new Set(u.words.slice(n, n + 6).map(w => w.icon)).size !== 6) bad(u.id, '그림 겹침'); }); if (u.g < 9 && u.words.some(w => !KO.test(w.say || ''))) bad(u.id, '한글 소리');
+  });
+  MS.starts.map(s => s.id).concat(MS.units.flatMap(MS.lessonIds)).forEach(id => { const l = MS.lesson(id); if (!l || !l.steps.length) return bad(id, '레슨 없음'); l.steps.forEach(s => { if (s.opts && new Set(s.opts.map(x => JSON.stringify(x))).size !== s.opts.length) bad(id, '보기 겹침'); if (/pick|find/.test(s.k) && s.opts.length !== 3) bad(id, '보기 수'); }); });
+  if (new Set(MS.STICKERS).size !== MS.starts.length + MS.units.length) bad('스티커', String(new Set(MS.STICKERS).size));
+  return { errs, info: '첫걸음 ' + MS.starts.length + ' · 그림 레슨 ' + MS.units.length * 5 };
+};
