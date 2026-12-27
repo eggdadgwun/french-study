@@ -245,3 +245,12 @@ header{background:linear-gradient(100deg,#1f4fbf,#6b4fd0 60%,#d2415a)}
 .album{display:grid;gap:6px;grid-template-columns:repeat(auto-fill,minmax(48px,1fr))}.album span{display:grid;place-items:center;height:48px;border-radius:14px;background:#eef0f6;color:#b4bacb;font-weight:800}.album .on{background:#fff3c4;font-size:28px}
 .nextl{display:block}
 @media(prefers-reduced-motion:reduce){.scene,.shake,.stop.next span{animation:none}}
+
+/* 쉬운 지문 */
+.easy .line{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:2px dashed var(--line)}.easy .line>div{flex:1;min-width:0}
+.pic1{font-size:34px;line-height:1.2;flex:none}.who{display:block;font-size:.8em;color:var(--accent)}.line>[data-from]{flex:none;padding:6px 10px}
+.easy .sent{font-size:1.2em;font-weight:600;cursor:default}.easy .sent:hover{background:none}.easy .sent.now{background:#ffe88a}
+.w{font:inherit;display:inline;padding:0;border:0;border-bottom:3px dotted #9db2ff;border-radius:0;background:none;box-shadow:none;color:inherit}.w.on{background:#ffe88a}
+.wtip{display:inline-block;margin:6px 0 0;padding:4px 12px;border-radius:12px;background:var(--ink);color:#fff;font:700 15px/1.5 system-ui,sans-serif}.wtip[hidden]{display:none}
+.tr{display:none;margin:4px 0 0;color:var(--muted);font:15px/1.5 system-ui,sans-serif}.mean-on .tr{display:block}
+.nb{white-space:nowrap}

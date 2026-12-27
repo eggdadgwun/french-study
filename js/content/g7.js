@@ -17,25 +17,28 @@ MS.add(7, `
 - 의견은 à mon avis, selon moi, je pense que로 시작해요. // Start an opinion with à mon avis, selon moi or je pense que.
 > Je n’aime pas la pluie. | 나는 비를 좋아하지 않아요. // I don’t like the rain.
 > À mon avis, la musique est importante. | 내 생각에 음악은 중요해요. // In my opinion, music is important.
-P info | Salut, je m’appelle Zoé !
-Bonjour ! Je m’appelle Zoé Landry et j’ai treize ans. J’habite à Lafayette, en Louisiane, avec ma mère, mon frère Théo et notre chien Gombo. À la maison, nous parlons anglais, mais ma grand-mère parle français avec moi tous les dimanches.
-J’adore la musique cadienne. Je joue de l’accordéon et mon frère joue du violon. Le samedi, nous jouons parfois dans un petit restaurant. Les gens dansent et chantent. C’est très amusant !
-Je n’aime pas beaucoup le sport, mais je marche souvent avec Gombo près du bayou. À mon avis, la nature est magnifique ici. Et toi, est-ce que tu aimes la musique ?
-Q Où habite Zoé ? | en Louisiane | au Québec | en France | en Haïti | “J’habite à Lafayette, en Louisiane” // “J’habite à Lafayette, en Louisiane”
-Q Avec qui est-ce que Zoé parle français ? | avec sa grand-mère | avec son chien | avec son frère | avec son professeur | 일요일마다 할머니와 프랑스어로 말해요. // She speaks French with her grandmother every Sunday.
-Q De quel instrument joue Théo ? | du violon | de l’accordéon | du piano | de la guitare | Zoé는 아코디언, Théo는 바이올린이에요. // Zoé plays the accordion; Théo plays the violin.
-Q Qu’est-ce que Zoé n’aime pas beaucoup ? | le sport | la nature | la musique | les dimanches | “Je n’aime pas beaucoup le sport” // “Je n’aime pas beaucoup le sport”
+P info | Bonjour, Zoé !
+👋 | Bonjour ! Je m’appelle Zoé. | 안녕! 내 이름은 조에야. // Hello! My name is Zoé.
+🎂 | J’ai douze ans. | 나는 열두 살이야. // I am twelve.
+🏠 | J’habite en Louisiane. | 나는 루이지애나에 살아. // I live in Louisiana.
+🐶 | J’ai un chien. | 나는 개가 한 마리 있어. // I have a dog.
+🎵 | J’aime la musique. | 나는 음악을 좋아해. // I like music.
+⚽ | Je n’aime pas le sport. | 나는 운동을 안 좋아해. // I don’t like sports.
+👵 | Je parle français avec ma grand-mère. | 나는 할머니와 프랑스어로 말해. // I speak French with my grandmother.
+Q Zoé a quel âge ? ~ 조에는 몇 살이에요? // How old is Zoé? | 12 ans | 10 ans | 11 ans | 15 ans | “J’ai douze ans.” douze = 12 // “J’ai douze ans.” douze = 12
+Q Quel animal a Zoé ? ~ 조에는 어떤 동물이 있어요? // What animal does Zoé have? | 🐶 un chien | 🐱 un chat | 🐰 un lapin | 🐟 un poisson | “J’ai un chien.” chien = 개 // “J’ai un chien.” chien = dog
+Q Zoé n’aime pas … ~ 조에가 안 좋아하는 것은? // What does Zoé not like? | ⚽ le sport | 🎵 la musique | 🐶 son chien | 👵 sa grand-mère | “Je n’aime pas le sport.” ne … pas = 안 // “Je n’aime pas le sport.” ne … pas = not
+Q Zoé parle français avec … ~ 조에는 누구와 프랑스어로 말해요? // Who does Zoé speak French with? | 👵 sa grand-mère | 👨 son père | 👦 son frère | 🧑‍🏫 son prof | avec ma grand-mère = 할머니와 함께 // avec ma grand-mère = with my grandmother
 A Au club de français
-Sam : Salut ! Tu es nouvelle au club ?
-Inès : Oui ! Je m’appelle Inès. J’ai douze ans.
-Sam : Moi, je suis Sam. Est-ce que tu aimes les jeux vidéo ?
-Inès : Non, pas vraiment. Je préfère le dessin. Et toi ?
-Sam : J’adore les jeux vidéo et le soccer. Nous avons un match demain.
-Inès : Super ! Je n’ai pas d’activité demain. À quelle heure est le match ?
-Sam : À quatre heures, au parc.
-Q Qu’est-ce qu’Inès préfère ? | le dessin | les jeux vidéo | le soccer | la musique | “Je préfère le dessin.” // “Je préfère le dessin.”
-Q À quelle heure est le match ? | à quatre heures | à deux heures | à trois heures | à six heures | “À quatre heures, au parc.” // “À quatre heures, au parc.”
-Q Inès est … | une nouvelle membre du club | la sœur de Sam | la professeure | une joueuse de soccer | Sam이 “Tu es nouvelle au club ?”라고 물어요. // Sam asks, “Tu es nouvelle au club ?”
+👋 | Sam : Salut ! Je m’appelle Sam. Et toi ? | 안녕! 내 이름은 샘이야. 너는? // Hi! My name is Sam. And you?
+😊 | Inès : Salut ! Je m’appelle Inès. | 안녕! 내 이름은 이네스야. // Hi! My name is Inès.
+🎮 | Sam : Tu aimes les jeux vidéo ? | 너 비디오 게임 좋아해? // Do you like video games?
+✏️ | Inès : Non. J’aime le dessin. | 아니. 나는 그림 그리기를 좋아해. // No. I like drawing.
+⚽ | Sam : Moi, j’aime le soccer. | 나는 축구를 좋아해. // Me, I like soccer.
+🎉 | Inès : Super ! | 멋지다! // Great!
+Q Inès aime … ~ 이네스가 좋아하는 것은? // What does Inès like? | ✏️ le dessin | 🎮 les jeux vidéo | ⚽ le soccer | 🎵 la musique | “J’aime le dessin.” dessin = 그림 그리기 // “J’aime le dessin.” dessin = drawing
+Q Sam aime … ~ 샘이 좋아하는 것은? // What does Sam like? | ⚽ le soccer | 🏒 le hockey | ✏️ le dessin | 📘 les livres | “Moi, j’aime le soccer.” // “Moi, j’aime le soccer.”
+Q Inès aime les jeux vidéo ? ~ 이네스는 비디오 게임을 좋아해요? // Does Inès like video games? | 👎 Non | 👍 Oui | 👍 Oui, beaucoup | 🤷 Je ne sais pas | 샘이 묻자 “Non.”이라고 했어요. // When Sam asks, she says “Non.”
 G Quel âge as-tu ? — ___ | J’ai douze ans. | Je suis douze ans. | J’ai douze. | Je fais douze ans. | 나이는 avoir + 숫자 + ans // Age: avoir + number + ans
 G Je ___ aime pas les araignées. | n’ | ne | pas | non | 모음 앞에서 ne는 n’가 돼요. // Before a vowel, ne becomes n’.
 G ___ est-ce que tu habites ? — À Ottawa. | Où | Quand | Qui | Pourquoi | 장소를 물을 때는 où // Use où to ask about a place.
@@ -79,24 +82,28 @@ D poss
 - pourquoi(왜) → parce que(왜냐하면) // pourquoi (why) → parce que (because)
 > Quand est-ce que le cours commence ? | 수업은 언제 시작해요? // When does class start?
 > Pourquoi est-ce que tu es fatigué ? | 너는 왜 피곤해? // Why are you tired?
-P info | Une école à Port-au-Prince
-Wideline a treize ans. Elle habite à Port-au-Prince, la capitale d’Haïti. Son école commence tôt : à sept heures et demie ! Le matin, elle met son uniforme, une jupe bleue et une chemise blanche, et elle marche avec ses voisines.
-En Haïti, il y a deux langues officielles : le français et le créole haïtien. En classe, Wideline lit et écrit dans les deux langues. Avec ses amis, dans la cour, elle parle surtout créole.
-Sa matière préférée est la science. Elle veut devenir ingénieure parce qu’elle veut construire des maisons solides. « Je dois beaucoup étudier, dit-elle, mais je peux réussir. » Après l’école, elle finit ses devoirs avant le souper, puis elle aide son petit frère à lire.
-Q À quelle heure commence l’école de Wideline ? | à 7 h 30 | à 7 h | à 8 h 30 | à 9 h | sept heures et demie = 7시 30분 // sept heures et demie = 7:30
-Q Quelles sont les langues officielles d’Haïti ? | le français et le créole haïtien | le français et l’anglais | l’espagnol et le créole haïtien | le français seulement | “deux langues officielles : le français et le créole haïtien” // “deux langues officielles : le français et le créole haïtien”
-Q Pourquoi est-ce que Wideline veut devenir ingénieure ? | pour construire des maisons solides | pour voyager | pour aider son professeur | pour gagner beaucoup d’argent | “parce qu’elle veut construire des maisons solides” // “parce qu’elle veut construire des maisons solides”
-Q Qu’est-ce qu’elle fait en premier après l’école ? | ses devoirs | la cuisine | une promenade | du sport | 저녁 식사 전에 숙제를 끝내요. // She finishes her homework before supper.
-A Le projet de science
-Noah : Lina, est-ce que tu veux travailler avec moi pour le projet de science ?
-Lina : Oui, je veux bien ! Quand est-ce que nous devons finir ?
-Noah : Vendredi. Nous pouvons travailler à la bibliothèque mardi.
-Lina : Mardi, je ne peux pas. J’ai une pratique de volleyball. Mercredi ?
-Noah : D’accord, mercredi après l’école. Je choisis le sujet : les volcans !
-Lina : Parfait. Je peux apporter mon ordinateur.
-Q Quand doivent-ils finir le projet ? | vendredi | mardi | mercredi | lundi | “Vendredi.” // “Vendredi.”
-Q Pourquoi Lina ne peut-elle pas travailler mardi ? | Elle a une pratique de volleyball. | Elle est malade. | Elle a un examen. | Elle garde son frère. | “J’ai une pratique de volleyball.” // “J’ai une pratique de volleyball.”
-Q Quel est le sujet du projet ? | les volcans | les animaux | les robots | les planètes | “les volcans !” // “les volcans !”
+P info | L’école de Wideline
+🏫 | Voici l’école de Wideline. | 여기는 위들린의 학교예요. // Here is Wideline’s school.
+🌴 | Elle habite en Haïti. | 그녀는 아이티에 살아요. // She lives in Haiti.
+🕖 | L’école commence à sept heures. | 학교는 일곱 시에 시작해요. // School starts at seven.
+💬 | À l’école, elle parle français et créole. | 학교에서 그녀는 프랑스어와 크레올어로 말해요. // At school she speaks French and Creole.
+🔬 | Elle aime la science. | 그녀는 과학을 좋아해요. // She likes science.
+🏗️ | Elle veut construire des maisons. | 그녀는 집을 짓고 싶어 해요. // She wants to build houses.
+📝 | Après l’école, elle finit ses devoirs. | 학교가 끝나면 그녀는 숙제를 끝내요. // After school she finishes her homework.
+Q Wideline habite où ? ~ 위들린은 어디에 살아요? // Where does Wideline live? | en Haïti | en France | au Canada | en Corée | “Elle habite en Haïti.” // “Elle habite en Haïti.”
+Q L’école commence à quelle heure ? ~ 학교는 몇 시에 시작해요? // What time does school start? | 🕖 à 7 heures | 🕗 à 8 heures | 🕘 à 9 heures | 🕙 à 10 heures | sept = 7 // sept = 7
+Q Elle aime … ~ 그녀가 좋아하는 과목은? // Which subject does she like? | 🔬 la science | 🎵 la musique | ✏️ le dessin | ⚽ le sport | “Elle aime la science.” // “Elle aime la science.”
+Q Elle veut construire … ~ 그녀는 무엇을 짓고 싶어 해요? // What does she want to build? | 🏠 des maisons | 🌉 des ponts | 🚗 des voitures | ⛵ des bateaux | maisons = 집들 // maisons = houses
+A Le projet
+🤝 | Noah : Lina, tu veux travailler avec moi ? | 리나, 나랑 같이 할래? // Lina, do you want to work with me?
+👍 | Lina : Oui ! Quand ? | 응! 언제? // Yes! When?
+📅 | Noah : Mardi, à la bibliothèque. | 화요일에 도서관에서. // Tuesday, at the library.
+👎 | Lina : Mardi, je ne peux pas. Mercredi ? | 화요일에는 못 해. 수요일은? // I can’t on Tuesday. Wednesday?
+🌋 | Noah : Oui, mercredi ! Le projet, c’est les volcans. | 그래, 수요일! 주제는 화산이야. // Yes, Wednesday! The project is about volcanoes.
+🎉 | Lina : Super ! J’aime les volcans. | 좋아! 나 화산 좋아해. // Great! I like volcanoes.
+Q Ils travaillent quand ? ~ 두 사람은 언제 만나요? // When do they work? | mercredi | mardi | lundi | vendredi | 화요일은 리나가 안 돼서 수요일로 정했어요. // Lina can’t on Tuesday, so they choose Wednesday.
+Q Ils travaillent où ? ~ 두 사람은 어디에서 만나요? // Where do they work? | 📚 à la bibliothèque | 🏠 à la maison | 🌳 au parc | 🍽️ au restaurant | bibliothèque = 도서관 // bibliothèque = library
+Q Le projet, c’est … ~ 숙제 주제는? // What is the project about? | 🌋 les volcans | 🐶 les animaux | 🤖 les robots | 🪐 les planètes | “Le projet, c’est les volcans.” // “Le projet, c’est les volcans.”
 G Tu ___ finir tes devoirs avant le souper. | dois | doit | devoir | devez | tu dois + 동사원형 // tu dois + infinitive
 G Elle veut ___ médecin. | devenir | devient | devenu | deviens | vouloir + 동사원형 // vouloir + infinitive
 G ___ est-ce que tu étudies ? — Parce que j’ai un test. | Pourquoi | Quand | Où | Combien | parce que로 답하니 pourquoi // The answer starts with parce que, so ask pourquoi.
@@ -137,24 +144,28 @@ D conj pres:finir,choisir,réussir,attendre,répondre,perdre,vouloir,pouvoir,dev
 - Il faut + 동사원형, Il est important de + 동사원형, Il est nécessaire de + 동사원형 // Il faut + infinitive, Il est important de + infinitive, Il est nécessaire de + infinitive
 > Il faut boire de l’eau. | 물을 마셔야 해요. // You have to drink water.
 > Il est important de dormir. | 자는 것이 중요해요. // It is important to sleep.
-P info | La soupe joumou, une soupe de liberté
-Chaque année, le premier janvier, les familles haïtiennes préparent de la soupe joumou. Dans cette soupe, il y a de la courge, de la viande, des pommes de terre, des carottes, du chou et des épices. Elle est jaune, chaude et délicieuse.
-Mais cette soupe n’est pas seulement un repas. Avant 1804, Haïti est une colonie française. Les personnes réduites en esclavage préparent la soupe pour les maîtres, mais elles n’ont pas le droit de manger cette soupe. Le premier janvier 1804, Haïti devient un pays libre. Ce jour-là, tout le monde peut enfin manger de la soupe joumou.
-Aujourd’hui, on partage la soupe avec les voisins et les amis. Depuis 2021, elle est sur la liste du patrimoine de l’UNESCO. Pour les Haïtiens d’Ottawa et de Montréal aussi, elle a le goût de la liberté.
-Q Quand est-ce qu’on mange surtout la soupe joumou ? | le premier janvier | le premier juillet | à Noël | en automne | “Chaque année, le premier janvier” // “Chaque année, le premier janvier”
-Q Quel légume donne sa couleur jaune à la soupe ? | la courge | le chou | la tomate | l’oignon | joumou는 호박(courge) 수프예요. 재료 중 노란 것은 courge예요. // Joumou is a squash (courge) soup; the yellow ingredient is the squash.
-Q Qu’est-ce qui arrive le 1er janvier 1804 ? | Haïti devient libre. | Haïti devient une colonie. | L’UNESCO visite Haïti. | On invente la carotte. | “Haïti devient un pays libre.” // “Haïti devient un pays libre.”
-Q Pourquoi est-ce que la soupe est un symbole ? | Elle représente la liberté. | Elle coûte cher. | Elle est facile à préparer. | Elle vient de Montréal. | 전에는 먹을 수 없던 수프를 자유의 날에 모두 함께 먹었어요. // People who had been forbidden to eat it could finally share it when the country became free.
+P info | La soupe joumou
+🍲 | C’est la soupe joumou. | 이것은 주무 수프예요. // This is joumou soup.
+🎃 | Dans la soupe, il y a de la courge. | 수프 안에는 호박이 있어요. // There is squash in the soup.
+🥕 | Il y a aussi de la viande et des carottes. | 고기와 당근도 있어요. // There are also meat and carrots.
+💛 | La soupe est jaune et chaude. | 수프는 노랗고 따뜻해요. // The soup is yellow and hot.
+📅 | En Haïti, on mange la soupe le premier janvier. | 아이티에서는 1월 1일에 이 수프를 먹어요. // In Haiti, people eat it on January 1.
+🕊️ | Le premier janvier 1804, Haïti devient libre. | 1804년 1월 1일, 아이티는 자유로운 나라가 돼요. // On January 1, 1804, Haiti becomes free.
+🤝 | On partage la soupe avec les amis. | 친구들과 수프를 나눠 먹어요. // People share the soup with friends.
+Q La soupe est de quelle couleur ? ~ 수프는 무슨 색이에요? // What colour is the soup? | 🟡 jaune | 🔴 rouge | 🟢 verte | ⚪ blanche | “La soupe est jaune et chaude.” jaune = 노란색 // “La soupe est jaune et chaude.” jaune = yellow
+Q Dans la soupe, il y a … ~ 수프 안에 있는 것은? // What is in the soup? | 🎃 de la courge | 🍎 des pommes | 🧀 du fromage | 🐟 du poisson | courge = 호박 // courge = squash
+Q On mange la soupe quand ? ~ 언제 먹어요? // When do people eat it? | le 1er janvier | le 1er juillet | le 25 décembre | le 14 février | premier janvier = 1월 1일 // premier janvier = January 1
+Q En 1804, Haïti devient … ~ 1804년에 아이티는 어떻게 돼요? // What does Haiti become in 1804? | 🕊️ libre | 🥶 froid | 😴 fatigué | 🟡 jaune | libre = 자유로운 // libre = free
 A À la cafétéria
-Le cuisinier : Bonjour ! Qu’est-ce que tu veux manger ?
-Amir : Bonjour ! Est-ce qu’il y a de la soupe aujourd’hui ?
-Le cuisinier : Oui, de la soupe aux légumes. Il y a aussi du poulet avec du riz.
-Amir : Je ne mange pas de viande. Je voudrais de la soupe et du pain, s’il vous plaît.
-Le cuisinier : Et comme boisson ? Du jus ou de l’eau ?
-Amir : De l’eau, merci. Il y a trop de sucre dans le jus.
-Q Qu’est-ce qu’Amir choisit ? | de la soupe et du pain | du poulet et du riz | de la soupe et du riz | du poulet et de la salade | 고기를 먹지 않아서 수프와 빵을 골라요. // He doesn’t eat meat, so he picks soup and bread.
-Q Qu’est-ce qu’Amir ne mange pas ? | de viande | de légumes | de pain | de soupe | “Je ne mange pas de viande.” // “Je ne mange pas de viande.”
-Q Pourquoi est-ce qu’il ne prend pas de jus ? | Il y a trop de sucre. | Il est trop froid. | Il coûte trop cher. | Il n’y a pas de jus. | “Il y a trop de sucre dans le jus.” // “Il y a trop de sucre dans le jus.”
+👨‍🍳 | Le cuisinier : Bonjour ! Tu veux de la soupe ? | 안녕! 수프 먹을래? // Hello! Do you want some soup?
+👍 | Amir : Oui, s’il vous plaît. Et du pain. | 네, 주세요. 빵도요. // Yes, please. And some bread.
+🍗 | Le cuisinier : Tu veux du poulet ? | 닭고기 줄까? // Do you want some chicken?
+👎 | Amir : Non, merci. Je ne mange pas de viande. | 아니요, 괜찮아요. 저는 고기를 안 먹어요. // No, thank you. I don’t eat meat.
+🥤 | Le cuisinier : Du jus ou de l’eau ? | 주스 줄까, 물 줄까? // Juice or water?
+💧 | Amir : De l’eau, merci ! | 물이요, 감사합니다! // Water, thank you!
+Q Amir mange … ~ 아미르가 먹는 것은? // What does Amir eat? | 🍲 de la soupe et du pain | 🍗 du poulet et du riz | 🥗 de la salade | 🍕 de la pizza | 수프와 빵을 골랐어요. // He chooses soup and bread.
+Q Amir ne mange pas … ~ 아미르가 안 먹는 것은? // What does Amir not eat? | 🥩 de viande | 🍞 de pain | 🍲 de soupe | 🍎 de pommes | “Je ne mange pas de viande.” // “Je ne mange pas de viande.”
+Q Amir boit … ~ 아미르가 마시는 것은? // What does Amir drink? | 💧 de l’eau | 🧃 du jus | 🥛 du lait | ☕ du café | “De l’eau, merci !” // “De l’eau, merci !”
 G Il est important ___ manger des légumes. | de | à | que | pour | il est important de + 동사원형 // il est important de + infinitive
 G Il faut ___ de l’eau. | boire | bois | boit | buvez | il faut + 동사원형 // il faut + infinitive
 G Je voudrais ___ confiture. | de la | du | des | de l’ | confiture는 여성 단수 // confiture is feminine singular
@@ -197,27 +208,29 @@ D art
 - aller 현재형 + 동사원형 = 곧 할 일. 부정은 aller를 감싸요. // aller in the present + infinitive = going to do. The negative goes around aller.
 > Je vais visiter le musée. | 나는 박물관에 갈 거예요. // I am going to visit the museum.
 > Nous n’allons pas prendre l’avion. | 우리는 비행기를 타지 않을 거예요. // We are not going to take the plane.
-P letter | Une carte postale de la Guadeloupe
-Chère Maude,
-Je suis en Guadeloupe avec mon père et ma tante ! La Guadeloupe est un archipel dans la mer des Caraïbes. Ici, les gens parlent français et créole. La Guadeloupe fait partie de la France, alors on paie avec des euros.
-Il fait chaud et la mer est turquoise. Ce matin, nous allons au marché de Pointe-à-Pitre. Je vais acheter des épices pour ma mère et une mangue pour moi. Demain, nous allons monter sur la Soufrière. C’est un volcan actif ! Mon père est un peu nerveux, mais moi, je suis prête.
-Samedi, nous allons rentrer au Canada. Je ne vais pas dormir dans l’avion parce que je vais regarder toutes mes photos.
-À bientôt,
-Océane
-Q Où est Océane ? | en Guadeloupe | en Haïti | au Canada | en Louisiane | “Je suis en Guadeloupe” // “Je suis en Guadeloupe”
-Q Pourquoi est-ce qu’on paie avec des euros ? | La Guadeloupe fait partie de la France. | Océane vient d’Europe. | Le marché est cher. | Les touristes préfèrent les euros. | 과들루프는 프랑스에 속해요. // Guadeloupe is part of France.
-Q Qu’est-ce qu’Océane va faire demain ? | monter sur un volcan | acheter des épices | rentrer au Canada | visiter un musée | “Demain, nous allons monter sur la Soufrière.” // “Demain, nous allons monter sur la Soufrière.”
-Q Comment est le père d’Océane avant l’excursion ? | un peu nerveux | très fâché | fatigué | malade | “Mon père est un peu nerveux” // “Mon père est un peu nerveux”
-A Quel chemin ?
-La touriste : Excusez-moi, où est le musée, s’il vous plaît ?
-Malik : Le musée ? Ce n’est pas loin. Vous allez tout droit et vous tournez à gauche à la banque.
-La touriste : À gauche à la banque. Et après ?
-Malik : Le musée est à côté du parc. Vous allez marcher environ dix minutes.
-La touriste : Est-ce que je peux prendre l’autobus ?
-Malik : Oui, le numéro neuf. Mais il fait beau, alors c’est agréable de marcher !
-Q Où est-ce que la touriste veut aller ? | au musée | à la banque | au parc | à la gare | “où est le musée” // “où est le musée”
-Q Où faut-il tourner à gauche ? | à la banque | au parc | à l’école | au musée | “vous tournez à gauche à la banque” // “vous tournez à gauche à la banque”
-Q Combien de temps faut-il marcher ? | environ dix minutes | environ deux minutes | environ neuf minutes | environ une heure | 9는 버스 번호예요. // Nine is the bus number.
+P letter | Une carte de Guadeloupe
+💌 | Chère Maude, | 모드에게 // Dear Maude,
+🏝️ | Je suis en Guadeloupe avec mon père. | 나는 아빠와 과들루프에 있어. // I am in Guadeloupe with my father.
+☀️ | Il fait chaud et la mer est belle. | 날씨는 덥고 바다는 아름다워. // It is hot and the sea is beautiful.
+💬 | Ici, on parle français et créole. | 여기서는 프랑스어와 크레올어로 말해. // Here people speak French and Creole.
+🛍️ | Ce matin, nous allons au marché. | 오늘 아침에 우리는 시장에 가. // This morning we are going to the market.
+🥭 | Je vais acheter une mangue. | 나는 망고를 하나 살 거야. // I am going to buy a mango.
+🌋 | Demain, nous allons voir un volcan ! | 내일 우리는 화산을 보러 갈 거야! // Tomorrow we are going to see a volcano!
+👋 | À bientôt ! Océane | 곧 만나! 오세안이 // See you soon! Océane
+Q Océane est où ? ~ 오세안은 어디에 있어요? // Where is Océane? | en Guadeloupe | au Canada | en Louisiane | en Corée | “Je suis en Guadeloupe” // “Je suis en Guadeloupe”
+Q Elle est avec qui ? ~ 누구와 함께 있어요? // Who is she with? | 👨 son père | 👩 sa mère | 👵 sa grand-mère | 👧 sa sœur | avec mon père = 아빠와 함께 // avec mon père = with my father
+Q Elle va acheter … ~ 무엇을 살 거예요? // What is she going to buy? | 🥭 une mangue | 🍌 une banane | 🍎 une pomme | 👒 un chapeau | “Je vais acheter une mangue.” // “Je vais acheter une mangue.”
+Q Demain, elle va voir … ~ 내일 무엇을 볼 거예요? // What will she see tomorrow? | 🌋 un volcan | 🎬 un film | 🏛️ un musée | 🐘 un éléphant | “Demain, nous allons voir un volcan !” // “Demain, nous allons voir un volcan !”
+A Où est le musée ?
+❓ | La touriste : Pardon, où est le musée ? | 실례합니다, 박물관이 어디예요? // Excuse me, where is the museum?
+⬆️ | Malik : Vous allez tout droit. | 똑바로 가세요. // Go straight ahead.
+🤔 | La touriste : D’accord. Et après ? | 알겠어요. 그다음에는요? // OK. And then?
+⬅️ | Malik : Vous allez à gauche. | 왼쪽으로 가세요. // Go left.
+👣 | La touriste : C’est loin ? | 멀어요? // Is it far?
+🌳 | Malik : Non, c’est à côté du parc. | 아니요, 공원 옆이에요. // No, it is next to the park.
+Q Elle cherche … ~ 무엇을 찾고 있어요? // What is she looking for? | 🏛️ le musée | 🏫 l’école | 🛍️ le marché | 🏖️ la plage | “où est le musée ?” // “où est le musée ?”
+Q Après, elle va … ~ 똑바로 간 다음에는? // After going straight, where does she go? | ⬅️ à gauche | ➡️ à droite | ⬆️ tout droit | 🏠 à la maison | gauche = 왼쪽 // gauche = left
+Q Le musée est à côté … ~ 박물관은 무엇 옆에 있어요? // What is the museum next to? | 🌳 du parc | 🌊 de la mer | 🏫 de l’école | 🚉 de la gare | à côté du parc = 공원 옆에 // à côté du parc = next to the park
 G Nous allons ___ cinéma. | au | à la | à le | en | à + le = au // à + le = au
 G Le musée est à côté ___ parc. | du | de le | de la | au | à côté de + le = du // à côté de + le = du
 G Elle va ___ une carte postale. | écrire | écrit | écris | écrivez | aller + 동사원형 // aller + infinitive
@@ -258,24 +271,28 @@ D pays
 - ne … pas는 avoir만 감싸요: je n’ai pas vu. // ne … pas goes around avoir only: je n’ai pas vu.
 - hier(어제), la semaine dernière(지난주), il y a deux jours(이틀 전) // hier (yesterday), la semaine dernière (last week), il y a deux jours (two days ago)
 > Hier, je n’ai pas mangé à la cafétéria. | 어제 나는 학교 식당에서 먹지 않았어요. // Yesterday I didn’t eat in the cafeteria.
-P story | Mon premier Mardi gras
-La semaine dernière, j’ai visité ma cousine Élise à Mamou, une petite ville de la Louisiane. Mardi matin, nous avons mis des costumes colorés et des masques. J’ai choisi un grand chapeau pointu.
-Ensuite, nous avons suivi les cavaliers de maison en maison. C’est le « courir de Mardi gras ». À chaque maison, les participants ont chanté et dansé pour demander des ingrédients : du riz, des oignons et même… une poule ! La poule a couru très vite dans la boue. Tout le monde a ri.
-Le soir, les familles ont préparé un énorme gombo avec les ingrédients. J’ai mangé deux bols ! J’ai aussi appris une chanson en français cadien. Je n’ai pas compris tous les mots, mais j’ai beaucoup chanté.
-Q Qu’est-ce que la personne a choisi ? | un chapeau pointu | un masque bleu | une poule | un cheval | “J’ai choisi un grand chapeau pointu.” // “J’ai choisi un grand chapeau pointu.”
-Q Pourquoi est-ce que les participants ont chanté et dansé ? | pour demander des ingrédients | pour gagner un prix | pour vendre des masques | pour trouver le chemin | “pour demander des ingrédients” // “pour demander des ingrédients”
-Q Qu’est-ce que les familles ont préparé le soir ? | un gombo | une soupe joumou | des crêpes | un gâteau | “un énorme gombo” // “un énorme gombo”
-Q Comment est-ce que la personne a trouvé la fête ? | amusante | triste | ennuyeuse | dangereuse | 모두 웃고, 많이 먹고 노래했어요. // Everyone laughed, and the narrator ate and sang a lot.
-A Ta fin de semaine
-Juliette : Salut, Omar ! Qu’est-ce que tu as fait samedi ?
-Omar : J’ai joué au basketball avec mon frère. Et toi ?
-Juliette : J’ai vu un film avec ma tante. Nous avons mangé beaucoup de maïs soufflé !
-Omar : Quel film avez-vous vu ?
-Juliette : Une comédie. J’ai beaucoup ri. Et dimanche, tu as fait tes devoirs ?
-Omar : Non… J’ai oublié mon livre à l’école !
-Q Qu’est-ce qu’Omar a fait samedi ? | Il a joué au basketball. | Il a vu un film. | Il a fait ses devoirs. | Il a visité sa tante. | “J’ai joué au basketball avec mon frère.” // “J’ai joué au basketball avec mon frère.”
-Q Avec qui est-ce que Juliette a vu un film ? | avec sa tante | avec Omar | avec son frère | avec sa mère | “avec ma tante” // “avec ma tante”
-Q Pourquoi est-ce qu’Omar n’a pas fait ses devoirs ? | Il a oublié son livre. | Il a perdu son crayon. | Il a trop mangé. | Il a dormi. | “J’ai oublié mon livre à l’école !” // “J’ai oublié mon livre à l’école !”
+P story | Mon Mardi gras
+🚗 | La semaine dernière, j’ai visité ma cousine. | 지난주에 나는 사촌 집에 갔어요. // Last week I visited my cousin.
+🎩 | J’ai mis un grand chapeau. | 나는 큰 모자를 썼어요. // I put on a big hat.
+🎶 | Nous avons chanté et dansé. | 우리는 노래하고 춤췄어요. // We sang and danced.
+🐔 | J’ai vu une poule. | 나는 암탉을 봤어요. // I saw a hen.
+💨 | La poule a couru très vite ! | 암탉은 아주 빨리 뛰었어요! // The hen ran very fast!
+😂 | Tout le monde a ri. | 모두 웃었어요. // Everyone laughed.
+🍲 | Le soir, nous avons mangé un gombo. | 저녁에 우리는 검보를 먹었어요. // In the evening we ate gumbo.
+Q J’ai visité … ~ 누구 집에 갔어요? // Who did the person visit? | 👧 ma cousine | 👵 ma grand-mère | 🧑‍🏫 mon prof | 👨 mon père | “j’ai visité ma cousine” // “j’ai visité ma cousine”
+Q J’ai mis … ~ 무엇을 썼어요? // What did the person put on? | 🎩 un chapeau | 🧤 des gants | 👗 une robe | 👟 des chaussures | “J’ai mis un grand chapeau.” // “J’ai mis un grand chapeau.”
+Q La poule a … ~ 암탉은 어떻게 했어요? // What did the hen do? | 💨 couru | 😴 dormi | 🎤 chanté | 🍽️ mangé | “La poule a couru très vite !” couru = 뛰었다 // “La poule a couru très vite !” couru = ran
+Q Le soir, nous avons mangé … ~ 저녁에 무엇을 먹었어요? // What did they eat in the evening? | 🍲 un gombo | 🍕 une pizza | 🎂 un gâteau | 🐟 un poisson | “nous avons mangé un gombo” // “nous avons mangé un gombo”
+A Samedi
+🏀 | Omar : Samedi, j’ai joué au basketball. Et toi ? | 토요일에 나는 농구를 했어. 너는? // On Saturday I played basketball. And you?
+🎬 | Juliette : Moi, j’ai vu un film avec ma tante. | 나는 이모랑 영화를 봤어. // I saw a film with my aunt.
+❓ | Omar : Tu as aimé le film ? | 영화 재미있었어? // Did you like the film?
+😂 | Juliette : Oui, j’ai beaucoup ri ! | 응, 많이 웃었어! // Yes, I laughed a lot!
+📘 | Juliette : Tu as fini tes devoirs ? | 숙제는 다 했어? // Did you finish your homework?
+😱 | Omar : Non ! J’ai oublié mon livre à l’école ! | 아니! 책을 학교에 두고 왔어! // No! I forgot my book at school!
+Q Samedi, Omar a joué … ~ 토요일에 오마르는 무엇을 했어요? // What did Omar play on Saturday? | 🏀 au basketball | ⚽ au soccer | 🏒 au hockey | 🎮 aux jeux vidéo | “j’ai joué au basketball” // “j’ai joué au basketball”
+Q Juliette a vu un film avec … ~ 줄리엣은 누구와 영화를 봤어요? // Who did Juliette see a film with? | 👩 sa tante | 👨 son père | 👦 Omar | 👵 sa grand-mère | tante = 이모, 고모 // tante = aunt
+Q Omar a oublié … ~ 오마르는 무엇을 두고 왔어요? // What did Omar forget? | 📘 son livre | 🎒 son sac | ✏️ son crayon | 🧥 son manteau | “J’ai oublié mon livre à l’école !” // “J’ai oublié mon livre à l’école !”
 G Hier, elle ___ ses clés. | a perdu | a perdé | a perdi | est perdu | -re → -u // -re → -u
 G Nous n’avons ___ vu le match. | pas | ne | non | jamais de | n’ + avoir + pas + 과거분사 // n’ + avoir + pas + past participle
 G Tu as ___ tes devoirs ? | fait | faire | fais | faité | faire → fait // faire → fait
@@ -315,24 +332,26 @@ D conj pc:regarder,manger,jouer,finir,choisir,perdre,attendre,faire,voir,prendre
 # 동의와 반대 // Agreeing and disagreeing
 - Je suis d’accord, Je ne suis pas d’accord, D’après moi… 뒤에 parce que로 까닭을 말해요. // Use Je suis d’accord, Je ne suis pas d’accord or D’après moi…, then give a reason with parce que.
 > Je ne suis pas d’accord parce que c’est trop cher. | 너무 비싸서 나는 반대예요. // I disagree because it is too expensive.
-P info | Deux îles, deux carnavals ?
-La Martinique et Haïti sont deux endroits des Caraïbes où l’on parle français et créole. Haïti est un pays indépendant, mais la Martinique est une région de la France. Haïti est beaucoup plus grande que la Martinique et sa population est plus nombreuse.
-Les deux ont un carnaval célèbre avant le carême. En Martinique, la fête a une tradition originale : le mercredi des Cendres, les gens portent du noir et du blanc et ils brûlent Vaval, le roi du carnaval. C’est une grande marionnette. En Haïti, le carnaval de Jacmel est connu pour ses beaux masques de papier mâché.
-Quel carnaval est le meilleur ? Selon Kenny, un jeune de Fort-de-France, la question n’est pas importante. « À mon avis, chaque carnaval est aussi intéressant que l’autre, parce que chaque carnaval raconte une histoire différente. »
-Q Quelle phrase est vraie ? | Haïti est plus grande que la Martinique. | La Martinique est plus grande qu’Haïti. | Haïti est aussi petite que la Martinique. | La Martinique est un pays indépendant. | “Haïti est beaucoup plus grande que la Martinique” // “Haïti est beaucoup plus grande que la Martinique”
-Q Qui est Vaval ? | le roi du carnaval, une marionnette | un jeune de Fort-de-France | un musicien haïtien | un masque de Jacmel | “Vaval, le roi du carnaval. C’est une grande marionnette.” // “Vaval, le roi du carnaval. C’est une grande marionnette.”
-Q Pour quoi est-ce que Jacmel est connu ? | ses masques de papier mâché | ses plages noires | sa soupe | son train | “ses beaux masques de papier mâché” // “ses beaux masques de papier mâché”
-Q Quelle est l’opinion de Kenny ? | Les deux carnavals sont aussi intéressants. | Le carnaval d’Haïti est meilleur. | Le carnaval est ennuyeux. | La Martinique est trop petite. | aussi intéressant que = 똑같이 흥미로운 // aussi intéressant que = as interesting as
+P info | Haïti et la Martinique
+💬 | En Haïti et en Martinique, on parle français et créole. | 아이티와 마르티니크에서는 프랑스어와 크레올어로 말해요. // In Haiti and Martinique, people speak French and Creole.
+📏 | La Martinique est plus petite qu’Haïti. | 마르티니크는 아이티보다 작아요. // Martinique is smaller than Haiti.
+🎉 | Les deux ont un carnaval célèbre. | 두 곳 모두 유명한 카니발이 있어요. // Both have a famous carnival.
+👑 | En Martinique, le roi du carnaval est Vaval. | 마르티니크에서 카니발의 왕은 바발이에요. // In Martinique, the king of the carnival is Vaval.
+🎭 | En Haïti, les masques sont beaux. | 아이티의 가면은 아름다워요. // In Haiti, the masks are beautiful.
+👦 | Kenny aime les deux carnavals. | 케니는 두 카니발을 모두 좋아해요. // Kenny likes both carnivals.
+Q La Martinique est … qu’Haïti. ~ 마르티니크는 아이티보다 어때요? // How does Martinique compare to Haiti? | 🐭 plus petite | 🐘 plus grande | 🟰 aussi grande | 🗻 plus haute | plus petite que = ~보다 더 작은 // plus petite que = smaller than
+Q Le roi du carnaval, c’est … ~ 카니발의 왕은 누구예요? // Who is the king of the carnival? | 👑 Vaval | 👦 Kenny | 🎭 un masque | 🐔 une poule | “le roi du carnaval est Vaval” roi = 왕 // “le roi du carnaval est Vaval” roi = king
+Q En Haïti, les masques sont … ~ 아이티의 가면은 어때요? // What are the masks like in Haiti? | 😍 beaux | 🤏 petits | 🧊 froids | 🧼 propres | “les masques sont beaux” // “les masques sont beaux”
+Q Kenny aime … ~ 케니가 좋아하는 것은? // What does Kenny like? | 🎉 les deux carnavals | 👑 seulement Vaval | 🎭 seulement les masques | 🏖️ la plage | les deux = 둘 다 // les deux = both
 A Ville ou campagne ?
-Rosalie : D’après moi, la ville est plus intéressante que la campagne.
-Tomas : Je ne suis pas d’accord ! La campagne est plus calme et l’air est plus propre.
-Rosalie : C’est vrai, mais en ville, il y a plus de cinémas et de restaurants.
-Tomas : Oui, mais les maisons sont moins chères à la campagne.
-Rosalie : Bon, la ville est meilleure pour les sorties et la campagne est meilleure pour dormir !
-Tomas : Là, je suis d’accord !
-Q Qu’est-ce que Tomas préfère ? | la campagne | la ville | la plage | la montagne | 시골이 더 조용하고 공기가 깨끗하다고 해요. // He says the country is calmer and the air cleaner.
-Q Selon Tomas, les maisons à la campagne sont … | moins chères | plus chères | plus grandes | moins propres | “les maisons sont moins chères à la campagne” // “les maisons sont moins chères à la campagne”
-Q À la fin, Rosalie et Tomas sont … | d’accord | fâchés | perdus | tristes | “Là, je suis d’accord !” // “Là, je suis d’accord !”
+🏙️ | Rosalie : J’aime la ville. Et toi ? | 나는 도시가 좋아. 너는? // I like the city. And you?
+🌾 | Tomas : Moi, j’aime la campagne. Elle est plus calme. | 나는 시골이 좋아. 더 조용해. // I like the country. It is calmer.
+🍽️ | Rosalie : Mais en ville, il y a plus de restaurants ! | 하지만 도시에는 식당이 더 많아! // But there are more restaurants in the city!
+💰 | Tomas : Oui, mais les maisons sont plus chères. | 응, 하지만 집이 더 비싸. // Yes, but the houses are more expensive.
+🙆 | Rosalie : C’est vrai. Je suis d’accord ! | 맞아. 나도 찬성이야! // That’s true. I agree!
+Q Tomas aime … ~ 토마스가 좋아하는 곳은? // Which does Tomas like? | 🌾 la campagne | 🏙️ la ville | 🏖️ la plage | 🏫 l’école | “Moi, j’aime la campagne.” // “Moi, j’aime la campagne.”
+Q La campagne est plus … ~ 시골은 어떻대요? // What is the country like? | 🤫 calme | 📢 bruyante | 💰 chère | 🥶 froide | “Elle est plus calme.” // “Elle est plus calme.”
+Q En ville, il y a plus de … ~ 도시에는 무엇이 더 많아요? // What is there more of in the city? | 🍽️ restaurants | 🐮 vaches | 🌳 arbres | 🚜 tracteurs | “en ville, il y a plus de restaurants” // “en ville, il y a plus de restaurants”
 G Ma sœur est ___ que moi. | plus grande | plus grand | plus grands | la plus grande de | sœur는 여성 단수 // sœur is feminine singular
 G Ce film est ___ que l’autre. | meilleur | plus bon | mieux | bon | bon → meilleur // bon → meilleur
 G Il y a plus ___ restaurants en ville. | de | que | des | les | 명사 비교: plus de + 명사 // Comparing nouns: plus de + noun

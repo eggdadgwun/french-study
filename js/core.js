@@ -2,6 +2,7 @@
    단원 쓰는 형식 (js/content/g*.js). "한국어 // English" 로 두 말을 함께 씀
    @ id | 아이콘 | 한국어 제목 | English title       % 교육과정에서 온 근거 ko // en
    # 개념 제목      - 설명      > 프랑스어 예문 | 뜻
+   쉬운 지문의 줄: 그림 | 프랑스어 | 문장 뜻       질문 뒤에 ~ 로 질문의 뜻을 붙일 수 있음
    P 종류 | 지문 제목   다음 줄부터 문단          A 제목   듣기 대화 ("이름: 말")
    Q 질문 | 정답 | 오답 | 오답 | 오답 | 해설      바로 앞 지문(또는 듣기)의 문제
    G 문법 문제 (형식은 Q 와 같음)                W 프랑스어 | 한국어 | English
@@ -24,13 +25,14 @@
     return out;
   };
   const passage = (kind, title, lines) => {
-    const names = [];
+    const names = [], easy = lines.every(l => / \| /.test(l)) && lines.map(l => { const f = l.split(' | '); if (f.length !== 3) throw new Error('쉬운 지문: ' + l); return { icon: f[0], t: two(f[2]) }; });
+    if (easy) lines = lines.map(l => l.split(' | ')[1]);
     const paras = lines.map(line => {
       const m = kind === 'dialogue' && /^((?:M\. |Mme |Dr )?[A-ZÀÉÈ][^:.!?]{0,20}) ?: (.+)$/.exec(line);
       if (m && !names.includes(m[1])) names.push(m[1]);
-      return { name: m ? m[1] : '', who: m ? names.indexOf(m[1]) : 0, s: kind === 'poem' ? [line] : sentences(m ? m[2] : line) };
+      return { name: m ? m[1] : '', who: m ? names.indexOf(m[1]) : 0, s: easy ? [m ? m[2] : line] : kind === 'poem' ? [line] : sentences(m ? m[2] : line) };
     });
-    return { kind, title, paras, words: lines.join(' ').split(/\s+/).length };
+    return { kind, title, paras, easy, words: lines.join(' ').split(/\s+/).length };
   };
   MS.units = []; MS.passages = {}; MS.items = {};
   const LV = { read: 0, listen: 1, G: 2 };
@@ -52,7 +54,7 @@
       else if (k === 'Q' || k === 'G') {
         if (f.length !== 6) throw new Error(u.id + ' 칸 수 ' + f.length + ': ' + v);
         const list = k === 'G' ? u.gq : u.qs, id = u.id + (k === 'G' ? ':g' : ':q') + list.length;
-        const q = { id, unit: u.id, skill: k === 'G' ? LV.G : LV[cur], q: f[0], choices: f.slice(1, 5), answer: 0, explain: two(f[5]) };
+        const q = { id, unit: u.id, skill: k === 'G' ? LV.G : LV[cur], q: f[0].split(' ~ ')[0], qt: / ~ /.test(f[0]) ? two(f[0].split(' ~ ')[1]) : undefined, choices: f.slice(1, 5), answer: 0, explain: two(f[5]) };
         if (k === 'Q') q.pid = u.id + '.' + cur; list.push(MS.items[id] = q);
       }
       else if (k === 'W') u.words.push({ fr: f[0], t: L(f[1], f[2]) });
@@ -63,6 +65,11 @@
     }
     flush();
   };
+  /* 단어 뜻: 글을 [글자, 뜻] 조각으로 나눔. 긴 덩어리부터 찾음 */
+  const GL = {}; let most = 1;
+  const words = s => s.match(/[\p{L}\p{N}-]+’?|[^\p{L}\p{N}]+/gu) || [], isW = w => /[\p{L}\p{N}]/u.test(w);
+  MS.addGloss = text => text.split(/[;\n]/).map(x => x.trim()).filter(Boolean).forEach(x => { const f = x.split('='); if (f.length !== 3) throw new Error('뜻 형식: ' + x); GL[f[0]] = L(f[1], f[2]); most = Math.max(most, words(f[0]).length); });
+  MS.glossed = s => { const w = words(s), out = []; for (let i = 0; i < w.length;) { let n = isW(w[i]) ? Math.min(most, w.length - i) : 0; for (; n; n--) if (GL[w.slice(i, i + n).join('').toLowerCase()]) break; out.push(n ? [w.slice(i, i + n).join(''), GL[w.slice(i, i + n).join('').toLowerCase()]] : [w[i]]); i += n || 1; } return out; };
   const count = s => (s.match(/[\p{L}\p{N}]+(?:-[\p{L}]+)*/gu) || []).length;
   /* 쓰기 자동 점검. 점수가 아니라 고칠 곳을 찾는 도구 */
   const LINK = /\b(et|mais|parce que|parce qu['’]|car|donc|alors|ensuite|puis|enfin|d['’]abord|cependant|pourtant|puisque|de plus|par conséquent|premièrement|ainsi|quand|si|lorsque|bien que|pendant que|dès que|après|avant de|d['’]ailleurs|en effet|par contre|en revanche|tandis que|en somme|grâce à|à cause de|afin que|quant à|d['’]un côté|au lieu de)(?![\p{L}])/giu;
