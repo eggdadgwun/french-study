@@ -30,6 +30,22 @@ globalThis.runChecks = MS => {
     all.forEach((p, n) => { if (JSON.stringify(p) !== JSON.stringify(MS.examPaper({ ...s, n }))) bad(w, n + ' 매번 다름'); if (p.total !== { unit: 25, mid: 60, final: 80 }[s.type]) bad(w, '총점 ' + p.total); const st = { mc: {}, rate: { write: { K: 4, T: 4, C: 4, A: 4 }, speak: { K: 4, T: 4, C: 4, A: 4 } } }; p.parts.forEach((x, i) => (x.blocks || []).forEach((b, j) => { if (b.pid && all[0] && new Set(x.blocks.map(y => y.pid)).size !== x.blocks.length) bad(w, '같은 지문'); b.items.forEach((q, k) => { four(q, w); st.mc[i + '.' + j + '.' + k] = q.answer; }); })); const got = MS.examScore(p, st).reduce((a, v) => a + v[0], 0); if (got !== p.total) bad(w, '만점 ' + got); });
     const flat = lang.flat(); if (new Set(flat).size !== flat.length) bad(w, '회차끼리 같은 언어 문제 ' + (flat.length - new Set(flat).size)); MS.examPaper({ ...s, n: null });
   }
+  /* 단어 카드: 외우는 법과 서로 다른 예문 셋, 예문마다 그 단어가 있음 */
+  const base = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/^(le|la|les|un|une) |^l’|^(se|me|te|nous|vous) |^[smt]’/, '');
+  /* 꼴이 크게 바뀌는 단어 */
+  const ODD = { 'être d’accord': /accord/, 'avoir .*': /^(ai|as|a|ont|avons|avez) /, 'dernier': /derniere?/ };
+  const seen = new Set();
+  for (const u of MS.units) for (const c of MS.cards(u.g, u.id)) {
+    seen.add(c.w); if (!c.tip) { bad(c.w, '외우는 법 없음'); continue; } both(c.tip, c.w); if (c.sex === '?') bad(c.w, '성별 모름');
+    if (c.ex.length !== 3 || new Set(c.ex.map(e => e.text)).size !== 3) bad(c.w, '예문 ' + c.ex.length);
+    c.ex.forEach(e => {
+      plain(e.text, c.w); if (!KO.test(e.ko)) bad(c.w, '예문 뜻 없음'); if (e.parts.length < 3 || e.parts.length % 2 === 0) return bad(c.w, '표시 없음: ' + e.text);
+      const got = base(e.parts.filter((_, i) => i % 2).join(' ')), odd = Object.keys(ODD).find(k => new RegExp('^' + k + '$').test(c.w)); if (odd ? !ODD[odd].test(got) : !got.includes(base(c.w).slice(0, 2))) bad(c.w, '예문에 단어 없음: ' + e.text);
+      if (e.text.split(/\s+/).length > 16) bad(c.w, '예문이 김: ' + e.text);
+    });
+    ['mean', 'word', 'fill'].forEach(k => { const q = MS.cardQuiz(c, MS.cards(u.g), k); if (q.picks.length !== 4 || new Set(q.picks.map(p => p.t.ko)).size !== 4 || q.picks[q.answer].w !== c.w) bad(c.w, '카드 문제 ' + k); });
+  }
+  MS.cardWords().forEach(w => { if (!seen.has(w)) bad(w, '단원에 없는 카드'); }); [7, 8, 9, 10, 11, 12].forEach(g => { const n = MS.cards(g).filter(MS.spelling).length; if (n < 20) bad('G' + g, '글자 맞추기 단어 ' + n); });
   return { errs, info: '단원 ' + MS.units.length + ' · 지문 ' + Object.keys(MS.passages).length + ' · 직접 쓴 문제 ' + hand + ' · 문제은행 ' + made + ' · 단어 ' + MS.units.reduce((a, u) => a + u.words.length, 0) + ' · 정답이 가장 긴 문제 ' + Math.round(100 * longest / hand) + '%' };
 };
 /* 그림 레슨 검사 */

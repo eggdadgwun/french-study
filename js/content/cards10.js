@@ -1,0 +1,74 @@
+/* Grade 10 카드. envoyer 는 cards8.js 에 있음 */
+MS.cardTips(`
+le siècle | 100년. 21세기는 le vingt et unième siècle // 100 years | Un *siècle*, c’est cent ans. = 한 세기는 백 년이에요. | Cette église a deux *siècles*. = 이 교회는 이백 년 됐어요. | Nous vivons au vingt et unième *siècle*. = 우리는 21세기에 살아요.
+le peuple | 영어 people과 닮았지만 ‘한 민족, 국민’ 전체 // A whole people or nation | Le *peuple* veut la paix. = 국민은 평화를 원해요. | Ce *peuple* a sa propre langue. = 이 민족은 자기 언어가 있어요. | Les Acadiens sont un *peuple* fier. = 아카디아인은 자부심 있는 민족이에요.
+cultiver | 영어 cultivate와 닮았어요 // Like “cultivate” | Il *cultive* des légumes. = 그는 채소를 길러요. | Nous *cultivons* un jardin. = 우리는 정원을 가꿔요. | Ils *cultivaient* du blé. = 그들은 밀을 경작했어요.
+exiger | 부탁보다 훨씬 센 말. 꼭 하라고 요구해요 // Stronger than demander | Le prof *exige* le silence. = 선생님은 조용히 하라고 하세요. | Ce travail *exige* du temps. = 이 일은 시간이 필요해요. | Elle *exige* une réponse. = 그녀는 대답을 요구해요.
+le serment | “prêter serment” = 맹세하다 // prêter serment = to take an oath | Il a fait un *serment*. = 그는 맹세했어요. | Ils refusent le *serment*. = 그들은 맹세를 거부해요. | Son *serment* est sérieux. = 그의 맹세는 진지해요.
+refuser | 영어 refuse와 같아요. 반대말은 accepter // Like “refuse” | Je *refuse* de mentir. = 나는 거짓말하지 않겠어요. | Il a *refusé* mon aide. = 그는 내 도움을 거절했어요. | Elle *refuse* le gâteau. = 그녀는 케이크를 사양해요.
+s’installer | 앱을 설치(install)하듯 자리를 잡는 것 // Install yourself somewhere | Ils *s’installent* à Moncton. = 그들은 몽턴에 정착해요. | *Installe-toi* ici ! = 여기 편히 앉아! | Nous *nous installons* dans la maison. = 우리는 집에 자리를 잡아요.
+de nos jours | nos(우리의) + jours(날들) = 우리 시대에 // Literally “of our days” | *De nos jours*, on écrit des courriels. = 오늘날에는 이메일을 써요. | *De nos jours*, tout va vite. = 오늘날에는 모든 것이 빨라요. | Le train est rapide *de nos jours*. = 오늘날 기차는 빨라요.
+à l’époque | époque는 시대, 영어 epoch // Like “epoch” | *À l’époque*, il n’y avait pas de télé. = 그때는 텔레비전이 없었어요. | *À l’époque*, j’étais petit. = 그때 나는 어렸어요. | Ils étaient pauvres *à l’époque*. = 그 당시 그들은 가난했어요.
+le bruit | 끝의 t는 소리 나지 않아요. 조용히! // The t is silent | Quel est ce *bruit* ? = 이게 무슨 소리야? | Ne fais pas de *bruit*. = 소리 내지 마. | Le *bruit* me fatigue. = 소음 때문에 피곤해요.
+la ferme | 영어 farm과 닮았어요. fermer(닫다)와는 달라요 // Like “farm” | Il y a des vaches à la *ferme*. = 농장에 소가 있어요. | Mes grands-parents ont une *ferme*. = 조부모님은 농장이 있어요. | Nous visitons une *ferme*. = 우리는 농장을 구경해요.
+le défilé | file은 줄. 줄지어 가는 행진 // Contains file (a line of people) | Le *défilé* commence à midi. = 행진은 정오에 시작해요. | J’aime la musique du *défilé*. = 나는 행진 음악이 좋아요. | Nous regardons le *défilé*. = 우리는 행진을 구경해요.
+la recette | 영어 recipe와 앞부분이 같아요 // Starts like “recipe” | C’est la *recette* de mamie. = 할머니의 조리법이에요. | Cette *recette* est facile. = 이 조리법은 쉬워요. | Lis la *recette* d’abord. = 먼저 조리법을 읽어.
+mélanger | 여러 색이 섞인 천 멜란지(mélange)를 떠올려요 // Think of a mélange (a mix) | *Mélange* les œufs et le lait. = 달걀과 우유를 섞어. | Il *mélange* les couleurs. = 그는 색을 섞어요. | Il faut bien *mélanger*. = 잘 섞어야 해요.
+ajouter | 요리할 때 “Ajoutez…”로 자주 나와요 // Very common in recipes | *Ajoute* du sel. = 소금을 넣어. | J’*ajoute* un mot. = 나는 단어를 하나 더해요. | Elle *ajoute* du sucre au thé. = 그녀는 차에 설탕을 넣어요.
+cuire | cuisine(부엌, 요리)과 가족 // Family of cuisine | Le gâteau *cuit* au four. = 케이크가 오븐에서 구워져요. | Fais *cuire* le riz. = 밥을 해. | La viande est *cuite*. = 고기가 익었어요.
+le four | 숫자 four(4)가 아니에요! 영어 furnace(화로)의 친척 // Not the number 4; related to “furnace” | Le *four* est chaud. = 오븐이 뜨거워요. | Mets la pizza au *four*. = 피자를 오븐에 넣어. | Ferme la porte du *four*. = 오븐 문을 닫아.
+la pâte | 파스타(pasta)도 반죽. ^는 사라진 s 자리 // The ^ marks a lost s: “paste”, “pasta” | La *pâte* est prête. = 반죽이 준비됐어요. | Mélange bien la *pâte*. = 반죽을 잘 섞어. | La *pâte* colle aux doigts. = 반죽이 손가락에 붙어요.
+cru | 영어 crude(날것 그대로의)를 떠올려요. 반대말은 cuit // Like “crude”; the opposite is cuit | Le poisson est *cru*. = 생선은 날것이에요. | Je mange des carottes *crues*. = 나는 생당근을 먹어요. | Ne mange pas d’œuf *cru*. = 날달걀을 먹지 마.
+la veille | “la veille de Noël” = 크리스마스이브 // la veille de Noël = Christmas Eve | La *veille* de Noël, on chante. = 크리스마스이브에 노래해요. | Je prépare mon sac la *veille*. = 나는 전날 가방을 챙겨요. | La *veille* du test, il dort bien. = 시험 전날 그는 잘 자요.
+le lendemain | demain(내일)이 들어 있어요. 그다음 날 // demain (tomorrow) is inside | Le *lendemain*, il a neigé. = 다음 날 눈이 왔어요. | Elle est partie le *lendemain*. = 그녀는 다음 날 떠났어요. | Le *lendemain* de la fête, je dors. = 파티 다음 날 나는 자요.
+le panneau | 영어 panel(판)과 닮았어요 // Like “panel” | Regarde le *panneau*. = 표지판을 봐. | Le *panneau* dit « stop ». = 표지판에 ‘멈춤’이라고 쓰여 있어요. | Il y a un *panneau* à gauche. = 왼쪽에 표지판이 있어요.
+interdit | inter + dit(말한). “안 돼!”라고 말해진 것 // dit = said: they said no | C’est *interdit* ! = 금지예요! | Il est *interdit* de courir ici. = 여기서 뛰는 것은 금지예요. | L’entrée est *interdite*. = 들어가면 안 돼요.
+sinon | si(만약) + non(아니) = 아니면 // si (if) + non (not) | Mange, *sinon* tu auras faim. = 먹어, 안 그러면 배고플 거야. | Cours, *sinon* tu seras en retard. = 뛰어, 안 그러면 늦어. | Mets ton manteau, *sinon* tu auras froid. = 외투 입어, 안 그러면 추울 거야.
+le courriel | courrier(우편) + électronique. 캐나다에서 만든 말이에요 // courrier + électronique, coined in Québec | J’écris un *courriel*. = 나는 이메일을 써요. | As-tu lu mon *courriel* ? = 내 이메일 읽었어? | Envoie-moi un *courriel*. = 나에게 이메일을 보내.
+décrire | écrire(쓰다)가 들어 있어요. 영어 describe // écrire (to write) is inside | *Décris* ta maison. = 너희 집을 묘사해 봐. | Il *décrit* la photo. = 그는 사진을 설명해요. | C’est difficile à *décrire*. = 묘사하기 어려워요.
+encourager | courage(용기)를 넣어 주는 것 // Put courage in | Mes amis m’*encouragent*. = 친구들이 나를 응원해요. | Elle *encourage* son équipe. = 그녀는 자기 팀을 응원해요. | Il faut *encourager* les élèves. = 학생들을 격려해야 해요.
+fier | 끝의 r을 소리 내요. 여자는 fière // Say the r; feminine fière | Je suis *fier* de toi. = 네가 자랑스러워. | Elle est *fière* de son projet. = 그녀는 자기 과제를 자랑스러워해요. | Papa est très *fier*. = 아빠는 아주 자랑스러워하세요.
+découvrir | dé + couvrir(덮다) = 덮개를 벗기다. 영어 dis-cover // dis + cover, just like English | Je *découvre* un nouveau jeu. = 나는 새로운 게임을 발견해요. | Nous voulons *découvrir* la ville. = 우리는 도시를 알아보고 싶어요. | Il a *découvert* un secret. = 그는 비밀을 발견했어요.
+se servir de | servir(시중들다) + de. 도구가 나를 섬기게 하기! // Let a tool serve you | Je *me sers d*’un crayon. = 나는 연필을 써요. | Elle *se sert de* l’ordinateur. = 그녀는 컴퓨터를 써요. | *Sers-toi de* ta tête ! = 머리를 써!
+grâce à | 좋은 결과에만! 나쁜 일은 à cause de // For good results; à cause de for bad ones | *Grâce à* toi, j’ai réussi. = 네 덕분에 성공했어. | *Grâce à* ce livre, je comprends. = 이 책 덕분에 이해해요. | Elle va mieux *grâce à* sa sœur. = 그녀는 언니 덕분에 나아졌어요.
+pourtant | mais(하지만)처럼 뜻밖의 일을 말할 때 // Like mais, when something is surprising | Il est petit, *pourtant* il est fort. = 그는 작지만 힘이 세요. | *Pourtant*, c’est vrai. = 하지만 사실이에요. | J’ai mangé, *pourtant* j’ai faim. = 나는 먹었는데도 배고파요.
+montrer | 영어 demonstrate(보여 주다)를 떠올려요 // Think of “demonstrate” | *Montre*-moi ta photo. = 네 사진을 보여 줘. | Il *montre* le chemin. = 그는 길을 알려 줘요. | Je vais te *montrer* ma chambre. = 내 방을 보여 줄게.
+essayer de | essayer(해 보다) + de + 할 일 // essayer + de + verb | J’*essaie de* dormir. = 나는 자려고 해요. | *Essaie de* comprendre. = 이해하려고 해 봐. | Il *essaie d*’ouvrir la porte. = 그는 문을 열려고 해요.
+le cadeau | 리본 달린 상자를 떠올려요. 여러 개는 cadeaux // The plural is cadeaux | C’est un *cadeau* pour toi. = 너에게 주는 선물이야. | Merci pour le *cadeau* ! = 선물 고마워! | J’ouvre mes *cadeaux*. = 나는 선물을 열어요.
+les déchets | 늘 여러 개로 써요. 영어로는 waste // Usually plural | Ramasse les *déchets*. = 쓰레기를 주워. | Les *déchets* vont à la poubelle. = 쓰레기는 쓰레기통에 버려요. | Il y a trop de *déchets* ici. = 여기 쓰레기가 너무 많아요.
+la forêt | 영어 forest. ê의 ^가 사라진 s예요 // The ^ marks the lost s of “forest” | Nous marchons dans la *forêt*. = 우리는 숲속을 걸어요. | La *forêt* est verte. = 숲은 초록색이에요. | Un ours vit dans cette *forêt*. = 이 숲에 곰이 살아요.
+l’espèce | 영어 species와 닮았어요. 여성 // Like “species”; feminine | Cette *espèce* est rare. = 이 종은 드물어요. | Il y a beaucoup d’*espèces* d’oiseaux. = 새의 종류는 많아요. | Le panda est une *espèce* protégée. = 판다는 보호받는 종이에요.
+menacé | 영어 menace(위협)와 가족 // Think of “menace” | Cet animal est *menacé*. = 이 동물은 위협받고 있어요. | La forêt est *menacée* par le feu. = 숲이 불의 위협을 받아요. | Les ours polaires sont *menacés*. = 북극곰은 위협받고 있어요.
+disparaître | dis + paraître(나타나다) = 안 나타나다. 영어 disappear // Like “disappear” | Le soleil *disparaît*. = 해가 사라져요. | Mon chat a *disparu* ! = 내 고양이가 사라졌어요! | Les abeilles vont *disparaître*. = 벌이 사라질 거예요.
+la sécheresse | sec, sèche(마른)에서 온 말 // From sec, sèche (dry) | La *sécheresse* tue les plantes. = 가뭄은 식물을 죽여요. | Il y a une *sécheresse* cet été. = 이번 여름에 가뭄이 들었어요. | Après la *sécheresse*, il a plu. = 가뭄 뒤에 비가 왔어요.
+le sol | 영어 soil(흙)과 닮았어요 // Like “soil” | Le *sol* est sec. = 땅이 말랐어요. | Il dort sur le *sol*. = 그는 바닥에서 자요. | Les plantes poussent dans ce *sol*. = 식물이 이 흙에서 자라요.
+soutenir | sou(아래) + tenir(잡다) = 밑에서 받쳐 주기 // Hold (tenir) from below | Je te *soutiens*. = 나는 너를 응원해. | Ils *soutiennent* le projet. = 그들은 그 계획을 지지해요. | Elle veut *soutenir* son ami. = 그녀는 친구를 돕고 싶어 해요.
+l’espoir | espérer(바라다)와 가족. 반대말은 désespoir // Family of espérer (to hope) | Il y a de l’*espoir*. = 희망이 있어요. | J’ai l’*espoir* de gagner. = 나는 이길 희망이 있어요. | Ne perds pas *espoir* ! = 희망을 잃지 마!
+le changement climatique | changement(변화) + climatique(기후의) // Reverse “climate change” | Le *changement climatique* est un problème. = 기후 변화는 문제예요. | Nous parlons du *changement climatique*. = 우리는 기후 변화에 대해 말해요. | Le *changement climatique* touche tout le monde. = 기후 변화는 모두에게 영향을 줘요.
+à cause de | cause(원인). 나쁜 일에 써요. 좋은 일은 grâce à // For bad results; grâce à for good ones | Je suis en retard *à cause de* la neige. = 눈 때문에 늦었어요. | Il pleure *à cause de* toi. = 너 때문에 그가 울어. | L’école est fermée *à cause de* la tempête. = 폭풍 때문에 학교가 닫혔어요.
+par conséquent | 영어 consequence(결과)를 떠올려요 // Think of “consequence” | Il est malade ; *par conséquent*, il reste au lit. = 그는 아파요. 따라서 침대에 있어요. | *Par conséquent*, nous devons partir. = 따라서 우리는 떠나야 해요. | Il pleut ; *par conséquent*, le match est annulé. = 비가 와요. 따라서 경기는 취소예요.
+le gaspillage | gaspiller = 낭비하다. -age로 끝나면 거의 남성 // Words in -age are usually masculine | Quel *gaspillage* ! = 정말 낭비야! | Il faut arrêter le *gaspillage*. = 낭비를 멈춰야 해요. | Le *gaspillage* d’eau est un problème. = 물 낭비는 문제예요.
+jeter | 영어 jettison(내던지다)을 떠올려요. je jette는 t가 둘! // Watch the double t: je jette | *Jette* ce papier. = 이 종이를 버려. | Je *jette* la balle. = 나는 공을 던져요. | Ne *jetez* pas le pain. = 빵을 버리지 마세요.
+il est temps que | temps(시간). 뒤에는 접속법이 와요 // temps = time; followed by the subjunctive | *Il est temps que* tu partes. = 네가 떠날 때야. | *Il est temps que* nous mangions. = 우리가 먹을 때예요. | *Il est temps qu*’il dorme. = 그가 잘 시간이에요.
+la loi | roi(왕)와 소리가 비슷해요. 왕이 만든 법! // Rhymes with roi (king), who made the laws | C’est la *loi*. = 그것이 법이에요. | Cette *loi* protège les enfants. = 이 법은 아이들을 보호해요. | Il respecte la *loi*. = 그는 법을 지켜요.
+la dépense | 영어 expense와 닮았어요 // Like “expense” | C’est une grosse *dépense*. = 큰 지출이에요. | Note tes *dépenses*. = 네가 쓴 돈을 적어. | Cette *dépense* est inutile. = 이 지출은 쓸데없어요.
+le bénévolat | béné-는 ‘좋은’. 좋은 마음으로 하는 일 // béné- = good, as in “benefit” | Je fais du *bénévolat*. = 나는 자원봉사를 해요. | Le *bénévolat* aide la communauté. = 자원봉사는 공동체를 도와요. | Elle aime son *bénévolat* à l’hôpital. = 그녀는 병원 자원봉사를 좋아해요.
+agir | 영어 agent(행동하는 사람)를 떠올려요 // An “agent” acts | Il faut *agir* vite. = 빨리 행동해야 해요. | Tu *agis* comme un enfant. = 너는 아이처럼 행동해. | Nous *agissons* ensemble. = 우리는 함께 행동해요.
+échouer | 배가 뭍에 걸리는 것도 échouer. réussir의 반대 // Also “to run aground”; opposite of réussir | J’ai peur d’*échouer*. = 나는 실패할까 봐 두려워요. | Il a *échoué* au test. = 그는 시험에 떨어졌어요. | Le plan *échoue*. = 계획이 실패해요.
+concerner | 영어 concern과 같아요 // Like “concern” | Cela te *concerne*. = 그건 너와 관련된 일이야. | Cette règle *concerne* tout le monde. = 이 규칙은 모두에게 해당돼요. | Ces questions nous *concernent*. = 이 문제들은 우리와 관련돼요.
+obligatoire | 영어 obligatory와 닮았어요. 반대말은 facultatif // Like “obligatory” | Le casque est *obligatoire*. = 헬멧은 꼭 써야 해요. | Ce cours est *obligatoire*. = 이 수업은 필수예요. | La réunion n’est pas *obligatoire*. = 모임은 의무가 아니에요.
+la voix | 영어 voice와 닮았어요. x는 소리 나지 않아요 // Like “voice”; the x is silent | Elle a une belle *voix*. = 그녀는 목소리가 예뻐요. | Parle à *voix* basse. = 작은 목소리로 말해. | J’entends ta *voix*. = 네 목소리가 들려.
+essentiel | 영어 essential과 같아요. 여자는 essentielle // Like “essential” | L’eau est *essentielle*. = 물은 꼭 필요해요. | C’est *essentiel* pour la santé. = 그것은 건강에 꼭 필요해요. | Le sommeil est *essentiel*. = 잠은 꼭 필요해요.
+le locuteur | 영어 eloquent(말 잘하는)의 loqu처럼 loc-은 말하기 // loc- = speak, as in “elocution” | C’est un *locuteur* du français. = 그는 프랑스어 화자예요. | Cette langue a peu de *locuteurs*. = 이 언어는 쓰는 사람이 적어요. | Le *locuteur* parle vite. = 화자는 빨리 말해요.
+l’accent | 영어 accent. é의 점도 accent, 말투도 accent // Both the mark on é and the way you speak | J’aime ton *accent*. = 네 억양이 좋아. | Il y a un *accent* sur ce mot. = 이 단어에는 악센트 표시가 있어요. | Elle parle avec un *accent* acadien. = 그녀는 아카디아 억양으로 말해요.
+l’argot | 끝의 t는 소리 나지 않아요. 친구끼리 쓰는 말 // The t is silent; words among friends | « Bouquin », c’est de l’*argot*. = ‘부캥’은 속어예요. | Les jeunes parlent *argot*. = 젊은이들은 은어를 써요. | N’écris pas d’*argot* ici. = 여기에 속어를 쓰지 마.
+le registre | tu를 쓸지 vous를 쓸지가 registre예요 // tu or vous? That is register | Ce *registre* est familier. = 이 말투는 편한 말투예요. | Choisis le bon *registre*. = 알맞은 말투를 골라. | Un courriel au directeur demande un *registre* poli. = 교장 선생님께 쓰는 이메일은 공손한 말투여야 해요.
+magasiner | magasin(가게) + -er. 캐나다에서 쓰는 말 // magasin (shop) + -er; Canadian French | J’aime *magasiner*. = 나는 쇼핑을 좋아해요. | Nous *magasinons* samedi. = 우리는 토요일에 쇼핑해요. | Elle *magasine* avec sa mère. = 그녀는 엄마와 쇼핑해요.
+le stationnement | station처럼 차가 서 있는 곳. 프랑스에서는 parking // Cars are “stationed” there | Le *stationnement* est plein. = 주차장이 꽉 찼어요. | Où est le *stationnement* ? = 주차장이 어디예요? | Ce *stationnement* est gratuit. = 이 주차장은 무료예요.
+quotidien | 매일 나오는 신문도 un quotidien // A daily newspaper is un quotidien | C’est mon travail *quotidien*. = 그건 내가 매일 하는 일이에요. | La vie *quotidienne* est simple ici. = 이곳의 일상생활은 단순해요. | La marche *quotidienne* fait du bien. = 매일 걷는 것은 몸에 좋아요.
+l’erreur | 영어 error와 닮았어요. 여성 // Like “error”; feminine | C’est une petite *erreur*. = 작은 실수예요. | J’ai fait une *erreur*. = 나는 실수했어요. | On apprend de ses *erreurs*. = 사람은 실수에서 배워요.
+autant | autant de + 명사 + que = ~만큼 많이 // autant de … que = as much … as | J’ai *autant* de livres que toi. = 나는 너만큼 책이 많아. | Il mange *autant* que moi. = 그는 나만큼 먹어요. | Je ne dors pas *autant*. = 나는 그만큼 자지 않아요.
+pareil | 영어 parallel(나란한)처럼 똑같은 두 줄을 떠올려요 // Picture two parallel lines, just the same | C’est *pareil*. = 똑같아요. | Nos sacs sont *pareils*. = 우리 가방은 똑같아요. | Je n’ai jamais vu une chose *pareille*. = 나는 그런 것을 본 적이 없어요.
+inconnu | in(아닌) + connu(알려진) // in (not) + connu (known) | Ce mot m’est *inconnu*. = 이 단어는 내가 모르는 말이에요. | Un homme *inconnu* attend dehors. = 모르는 남자가 밖에서 기다려요. | Cette chanson est *inconnue* ici. = 이 노래는 여기서 알려지지 않았어요.
+s’adapter | 영어 adapt와 같아요 // Like “adapt” | Je *m’adapte* vite. = 나는 빨리 적응해요. | Les animaux *s’adaptent* au froid. = 동물들은 추위에 적응해요. | Il faut *s’adapter*. = 적응해야 해요.
+`);
