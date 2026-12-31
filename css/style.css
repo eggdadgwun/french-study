@@ -281,3 +281,6 @@ header{background:linear-gradient(100deg,#1f4fbf,#6b4fd0 60%,#d2415a)}
 .miss{border-top:2px dashed var(--line);padding:6px 0}.miss p{margin:4px 0}.miss button{padding:2px 8px;box-shadow:none}
 @media(max-width:560px){.stick{flex-wrap:nowrap;gap:6px}.stick button{padding:10px 8px;white-space:nowrap;flex:1}.stick .hear{flex:none}.mtiles{grid-template-columns:repeat(3,minmax(0,1fr))}.game small{font-size:.8em}}
 #deck{max-width:100%}
+/* 설치 안내 / install */
+#install{max-width:820px;margin:0 auto;padding:0 14px 40px}#install[hidden]{display:none}main:has(+#install:not([hidden])){padding-bottom:0}#install ol{margin:10px 0;padding-left:22px}
+@media print{#install{display:none}}
