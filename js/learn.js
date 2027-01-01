@@ -23,6 +23,9 @@
     else if (l.startsWith('~ ')) l.slice(2).split(' | ').forEach((x, i) => { MS.unit(u.id).words[i].say = x.trim(); });
     else { const i = l.indexOf(' | '); u.topics.push(t = { icon: l.slice(0, i), tip: two(l.slice(i + 3)) }); }
   }); };
+  /* 마인드맵 요약: 단원 → 개념 → 핵심 줄. 내용은 js/content/map.js */
+  MS.maps = {};
+  MS.addMap = text => { let m; text.split('\n').map(x => x.trim()).filter(Boolean).forEach(l => { if (l.startsWith('@ ')) m = MS.maps[l.slice(2).trim()] = []; else m.push(l.split(' | ').map(two)); }); };
   /* 단어 카드 두 장 → 맞히기 → … → 짝 맞추기 → 문장 만들기 */
   const wordSteps = (words, builds, r) => {
     const out = [], opt = (w, n) => MS.shuffle([w, ...MS.shuffle(words.filter(x => x !== w), r).slice(0, n - 1)], r);
