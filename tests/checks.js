@@ -25,6 +25,15 @@ globalThis.runChecks = MS => {
       b.forEach(q => { const w = u.id + ':' + l; if (!q.unit || q.answer === undefined) bad(w, '빈 문제'); both(q.explain, w); if (typeof q.q === 'string') plain(q.q, w); if (q.typed) { if (!q.typed.length || q.typed.some(x => !x)) bad(w, '답 없음'); } else four(q, w); if (/undefined|NaN|null/.test(JSON.stringify([q.q, q.choices, q.explain]))) bad(w, '글 깨짐 ' + JSON.stringify(q)); if (typeof q.q === 'string' && /\b(je|que|ne) [aeéêiouâ]/i.test(q.q.replace(/je \(j’\)/gi, ''))) bad(w, '줄임 빠짐: ' + q.q); if (MS.item(q.id) !== q && !MS.items[q.id]) bad(w, '번호로 못 찾음'); });
     }
   }
+  /* 쓰기 1차 채점: 모범 글은 높게, 부족한 글은 낮게, 바른 프랑스어에서 틀렸다고 하지 않음 */
+  const LVS = (t, u, own) => MS.grade(t, u, own).lv, low = (w, t, u, want) => { const g = LVS(t, u); if (Object.values(g).some(v => !want.includes(v))) bad('1차 채점', w + ' ' + JSON.stringify(g)); };
+  for (const u of MS.units) {
+    const m = u.model.join('\n'), r = MS.grade(m, u, true); if (Object.values(r.lv).some(v => v < 3 || v > 4)) bad(u.id, '모범 글 1차 채점 ' + JSON.stringify(r.lv)); r.need.forEach(x => { both(x.t, u.id); if (x.got < x.want) bad(u.id, '모범 글에서 못 찾음: ' + x.t.ko + ' ' + x.got + '/' + x.want); }); Object.values(r.why).flat().forEach(x => both(x.t, u.id));
+    ['read', 'listen'].map(k => MS.passages[u.id + '.' + k].paras.map(p => p.s.join(' ')).join('\n')).concat(u.topics.flatMap(t => t.ex.map(e => e.fr)).join('\n')).forEach(t => MS.grade(t, u, true).why.K.forEach(x => { if (/^고칠 곳/.test(x.t.ko)) bad(u.id, '바른 글을 틀렸다고 함: ' + x.t.ko); }));
+    low(u.id + ' 모범 글 베끼기', m, u, [0]);
+  }
+  { const u = MS.unit('g7u1'); low('빈 글', ' ', u, [0]); low('영어', 'My name is Leo and I am twelve. I like soccer because it is fun and I live in Ottawa with my family.', u, [6]); low('한국어', '저는 레오입니다. 축구를 좋아합니다.', u, [6]); low('되풀이', 'Je m’appelle Léo. J’aime le soccer. '.repeat(9), u, [1, 2, 6]);
+    const k = MS.grade('Je appelle Léo. Je habite ici. Je manges une gâteau avec ma frère. Nous joue au parc.', u).why.K[2].t.ko; ['je appelle', 'je habite', 'je manges', 'ma frère', 'nous joue'].forEach(x => { if (!k.includes(x)) bad('1차 채점', '못 찾음 ' + x + ' / ' + k); }); }
   /* OCDSB PR.584.CUR 부록 A 의 경계 */
   [[100, '4+'], [95, '4+'], [94, '4'], [87, '4'], [86, '4-'], [80, '4-'], [79, '3+'], [76, '3'], [72, '3-'], [69, '2+'], [66, '2'], [62, '2-'], [59, '1+'], [56, '1'], [52, '1-'], [50, '1-'], [49, 'R']].forEach(([p, w]) => { if (MS.levelOf(p, 7) !== w) bad('수준', p + ' ' + MS.levelOf(p, 7)); }); if (MS.levelOf(49, 9) !== '') bad('수준', '9학년 R');
   MS.LEVELS.forEach(l => { both(l[4], '수준'); const [a, b] = l[3].split('–').map(Number); if (l[2] * 100 < a || l[2] * 100 > (b || a)) bad('수준', l[1]); });

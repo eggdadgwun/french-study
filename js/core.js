@@ -81,9 +81,10 @@
     const co = /(?:^|\s)(à le|à les|de le)\s+(?!(?:\p{L}+)(?:er|ir|re)(?!\p{L}))/iu.exec(t); add(!co, co ? '줄여 써야 할 수 있어요: “' + co[1] + '” (au, aux, du)' : '관사 결합(au, aux, du, des)이 맞아 보여요', co ? 'This may need to contract: “' + co[1] + '” (au, aux, du)' : 'Contractions (au, aux, du, des) look right');
     const s = sentences(text.replace(/\n+/g, ' ')), cap = s.filter(x => !/^[«\s–-]*[A-ZÀÂÇÉÈÊÎÔŒ0-9]/.test(x)); add(s.length >= 3 && !cap.length && /(?:[.!?»]|[,.\n] ?\p{Lu}[\p{L}-]+(?: \p{Lu}[\p{L}-]+){0,2})\s*$/u.test(text), '문장이 대문자로 시작하고 마침표로 끝나나요?', 'Sentences start with a capital and end with punctuation');
     add(/[éèêàâçîôûùëï]/i.test(text), '악센트(é, è, ê, à, ç…)를 썼나요?', 'Accents (é, è, ê, à, ç…) are used');
-    const plainT = ' ' + bare(t).replace(/'/g, ' '), used = u.words.filter(w => { const b = bare(w.fr).split(/[ ']/).filter(x => x !== 'avoir').sort((a, z) => z.length - a.length)[0]; return plainT.includes(' ' + b.slice(0, Math.max(4, Math.min(5, b.length - 2)))); }).length; add(used >= 3, '단원 단어 ' + used + '개 사용 (3개 이상)', used + ' unit words used (goal: 3)');
+    const used = MS.unitWords(text, u); add(used >= 3, '단원 단어 ' + used + '개 사용 (3개 이상)', used + ' unit words used (goal: 3)');
     return out;
   };
+  MS.unitWords = (text, u) => { const plainT = ' ' + bare(' ' + text.trim() + ' ').replace(/'/g, ' '); return u.words.filter(w => { const b = bare(w.fr).split(/[ ']/).filter(x => x !== 'avoir').sort((a, z) => z.length - a.length)[0]; return plainT.includes(' ' + b.slice(0, Math.max(4, Math.min(5, b.length - 2)))); }).length; };
   const norm = s => s.toLowerCase().normalize('NFC').replace(/[’`´]/g, "'").replace(/\s*-\s*/g, '-').replace(/' +/g, "'").replace(/\s+/g, ' ').replace(/[.!?]+$/, '').trim();
   const bare = s => norm(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   Object.assign(MS, { L, two, seeded, shuffle, sentences, passage, count, norm, bare, unit: id => MS.units.find(u => u.id === id) });
