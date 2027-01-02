@@ -313,3 +313,4 @@ main:has(.mm){max-width:1100px}
 .mm li>ul,.mm>ul{position:relative}.mm ul::before{left:0;top:50%;width:calc(var(--in)*.5);border-top:var(--w) solid var(--c,var(--ink))}
 }
 @media print{.mm *{-webkit-print-color-adjust:exact;print-color-adjust:exact}.mm>ul>li{break-inside:avoid}}
+.ai{margin:12px 0}.ai .btn{display:inline-block;margin-bottom:8px}.ai ol{margin:8px 0;padding-left:22px}.ai #aitext{margin-top:8px;font-size:.86em}

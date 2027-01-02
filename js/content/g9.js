@@ -52,7 +52,7 @@ W le visiteur | 손님, 방문객 | visitor
 W le lycée | 고등학교 (프랑스·아프리카) | high school (France, Africa)
 W depuis | ~부터, ~째 | since, for
 W la plupart | 대부분 | most
-T 100 | 나의 하루와 Awa의 하루를 비교하세요. avoir 표현 네 개와 시간 표현, depuis를 쓰세요. // Compare your day with Awa’s. Use four avoir expressions, time markers and depuis.
+T 100 | 나의 하루와 Awa의 하루를 비교하세요. avoir 표현 네 개와 시간 표현, depuis를 쓰세요. // Compare your day with Awa’s. Use four avoir expressions, time markers and depuis. | read
 S 짝에게 지금 기분과 필요한 것을 묻고 답하세요 (avoir 표현 다섯 개). // Ask and answer about feelings and needs with a partner, using five avoir expressions.
 M Je me lève à sept heures et j’ai toujours sommeil ! Awa se lève plus tôt que moi, à six heures. Elle prend un car rapide, mais moi, je marche jusqu’à l’école parce que j’habite tout près. Je n’ai donc pas peur d’arriver en retard.
 M À midi, j’ai très faim et je mange à la cafétéria avec mes amis. Awa mange avec sa famille autour d’un grand plat. À mon avis, cette tradition est belle. J’étudie le français depuis cinq ans et j’ai envie de visiter le Sénégal un jour, car l’hospitalité est une valeur importante pour moi aussi.
