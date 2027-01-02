@@ -5,7 +5,7 @@
   const MS = G.MS, L = MS.L, URL = 'https://api.anthropic.com/v1/', KEY = 'frenchstudy.ai';
   /* [모델, 이름, 입력 $/100만 토큰, 출력 $/100만 토큰] 2026-12 기준 */
   MS.AI_MODELS = [['claude-opus-5-6', 'Claude Opus 5.6', 4, 20], ['claude-sonnet-5-6', 'Claude Sonnet 5.6', 2, 10], ['claude-haiku-5-5', 'Claude Haiku 5.5', 0.1, 0.5]];
-  const fresh = () => ({ key: '', model: MS.AI_MODELS[0][0], paste: false, n: 0, cost: 0 });
+  const fresh = () => ({ key: '', model: MS.AI_MODELS[0][0], paste: true, n: 0, cost: 0 });
   let conf = fresh(); try { conf = Object.assign(conf, JSON.parse(G.localStorage.getItem(KEY))); } catch (e) { /* 저장소를 못 쓰면 메모리만 사용 */ }
   if (!MS.AI_MODELS.some(m => m[0] === conf.model)) conf.model = MS.AI_MODELS[0][0];
   const save = c => { Object.assign(conf, c); try { G.localStorage.setItem(KEY, JSON.stringify(conf)); return true; } catch (e) { return false; } };
