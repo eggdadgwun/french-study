@@ -6,7 +6,7 @@
    P 종류 | 지문 제목   다음 줄부터 문단          A 제목   듣기 대화 ("이름: 말")
    Q 질문 | 정답 | 오답 | 오답 | 오답 | 해설      바로 앞 지문(또는 듣기)의 문제
    G 문법 문제 (형식은 Q 와 같음)                W 프랑스어 | 한국어 | English
-   T 최소 단어 수 | 쓰기 과제    S 말하기 과제    M 모범 글 문단
+   T 최소 단어 수 | 쓰기 과제 (지문을 알아야 하는 과제는 끝에 | read 또는 | listen)    S 말하기 과제    M 모범 글 문단
    D 만드는 문제: "conj 시제:동사,동사 …" 또는 만들기 이름 (js/gens.js) */
 (function (G) {
   const MS = G.MS = G.MS || {};
@@ -58,7 +58,7 @@
         if (k === 'Q') q.pid = u.id + '.' + cur; list.push(MS.items[id] = q);
       }
       else if (k === 'W') u.words.push({ fr: f[0], t: L(f[1], f[2]) });
-      else if (k === 'T') u.task = { min: +f[0], q: two(f[1]) };
+      else if (k === 'T') { u.task = { min: +f[0], q: two(f[1]) }; if (f[2]) u.task.ref = u.id + '.' + f[2]; }
       else if (k === 'S') u.speak = two(v);
       else if (k === 'M') u.model.push(v);
       else if (k === 'D') u.gens.push(v);
